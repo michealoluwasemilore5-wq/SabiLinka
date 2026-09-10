@@ -1,0 +1,28 @@
+User-agent: *
+Allow: /
+Allow: /login
+Allow: /signup
+
+# Private/API areas are not public search pages.
+Disallow: /api/
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /private-admin.html
+Disallow: /dashboard
+Disallow: /worker
+Disallow: /customer-profile
+Disallow: /worker-requests
+Disallow: /worker-tracking
+Disallow: /notifications
+Disallow: /settings
+Disallow: /chat
+Disallow: /bookings
+Disallow: /tracking
+Disallow: /service-request
+Disallow: /service-request-details
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /verify-email
+Disallow: /search
+
+Sitemap: https://sabilinka.shop/sitemap.xml

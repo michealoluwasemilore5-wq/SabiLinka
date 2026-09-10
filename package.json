@@ -1,0 +1,26 @@
+{
+  "name": "sabilinka-postgresql",
+  "version": "4.2.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "db:setup": "node scripts/setup.js",
+    "setup:local": "node scripts/setup-local.js",
+    "test:production": "node scripts/production-check.js",
+    "test:security": "node scripts/security-check.js"
+  },
+  "dependencies": {
+    "cors": "2.8.5",
+    "dotenv": "16.4.5",
+    "express": "4.21.2",
+    "express-rate-limit": "7.5.0",
+    "helmet": "8.1.0",
+    "multer": "2.0.2",
+    "jsonwebtoken": "9.0.2",
+    "pg": "8.13.1",
+    "web-push": "3.6.7"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

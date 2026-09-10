@@ -1,0 +1,12 @@
+SabiLinka navigation repair report
+=================================
+
+Applied:
+- Replaced navigation-hostile service worker with network-first HTML navigation.
+- Removed the behavior that returned cached /index.html for every uncached navigation.
+- Added old-cache cleanup and service-worker update handling.
+- Added mobile navigation/touch safety patch to HTML pages.
+- Added build marker: sabilinka-build.json.
+
+Potential internal HTML links that do not map to a discovered HTML file:
+- None found by static href scan.

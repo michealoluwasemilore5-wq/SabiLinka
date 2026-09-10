@@ -1,0 +1,583 @@
+ :root{--navy:#063b24;--purple:#16a34a;--purple2:#22c55e;--muted:#667085;--line:#e4e7ec;--bg:#f7f7fb;--green:#12805c;--red:#b42318;--gold:#9a6700}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#171225;background:var(--bg);line-height:1.5}.admin-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.admin-nav{min-height:72px;display:flex;align-items:center;gap:16px}.admin-logo{margin-right:auto}.admin-badge{display:inline-flex;margin-left:10px;background:#e9f8ef;color:var(--purple);padding:5px 9px;border-radius:20px;font-size:11px;font-weight:900}.admin-main{padding:32px 0 70px}.admin-container{width:min(1250px,94%);margin:auto}.admin-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 30px #1720330c}.login-card{max-width:720px;margin:40px auto}.admin-eyebrow{font-size:11px;letter-spacing:1.7px;font-weight:900;color:var(--purple);margin:0 0 5px}.admin-title{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:8px 0}.admin-subtitle{color:var(--muted);margin:6px 0}.admin-form{display:grid;gap:10px;max-width:520px;margin-top:22px}.admin-input{width:100%;border:1px solid #dfe3e9;border-radius:11px;padding:13px;background:#fff;font:inherit;outline:none}.admin-input:focus{border-color:var(--purple);box-shadow:0 0 0 3px #7c3aed18}.admin-btn{border:0;border-radius:10px;background:var(--purple);color:#fff;padding:11px 15px;font-weight:900;cursor:pointer}.admin-btn.secondary{background:var(--navy)}.admin-btn.light{background:#f2f4f7;color:var(--navy)}.admin-message{font-weight:800;margin:3px 0}.admin-message.error,.field-error{color:var(--red)}.admin-message.ok{color:var(--green)}.admin-stats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:0 0 20px}.admin-stat{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px}.admin-stat strong{display:block;font-size:27px}.admin-stat span{color:var(--muted);font-size:12px;text-transform:capitalize}.admin-tabs{display:flex;gap:7px;overflow:auto;padding:4px;margin-bottom:18px}.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 15px;font-weight:800;white-space:nowrap;cursor:pointer}.tab.active{background:var(--purple);color:#fff;border-color:var(--purple)}.tab-panel{min-height:300px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:10px 0 16px}.section-head h2,.admin-panel h2{margin:0}.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.mini-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:15px}.mini-card{background:#f5fbf7;border:1px solid #d9f1e2;border-radius:12px;padding:14px}.mini-card b{font-size:22px;display:block}.mini-card small{color:var(--muted)}.admin-list{display:grid;gap:12px}.admin-listing{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px;display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center}.admin-listing.featured{border:2px solid var(--purple)}.admin-listing-name{font-size:18px;font-weight:900}.admin-meta{color:var(--muted);font-size:13px}.admin-status{display:inline-flex;margin-top:6px;padding:4px 8px;border-radius:20px;background:#f2f4f7;font-size:11px;font-weight:900}.admin-status.approved{background:#eaf8f1;color:var(--green)}.admin-status.rejected{background:#fdecea;color:var(--red)}.admin-status.pending{background:#fff4df;color:var(--gold)}.admin-actions{display:flex;gap:6px;flex-wrap:wrap}.chat-admin-layout{display:grid;grid-template-columns:380px 1fr;gap:14px;min-height:600px}.chat-threads{background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px;overflow:auto;max-height:700px}.chat-thread-admin{width:100%;border:0;border-bottom:1px solid #eee;background:#fff;text-align:left;padding:14px;border-radius:12px;cursor:pointer}.chat-thread-admin:hover,.chat-thread-admin.active{background:#e9f8ef}.chat-thread-admin strong{display:block}.chat-thread-admin span,.chat-thread-admin small{display:block;color:var(--muted);margin-top:3px}.chat-viewer{display:flex;flex-direction:column;min-height:600px}.chat-meta{background:#f5fbf7;border-radius:12px;padding:12px;margin-bottom:12px}.messages{flex:1;overflow:auto;display:grid;gap:10px;align-content:start;padding:8px}.msg{max-width:80%;padding:10px 13px;border-radius:14px;background:#f2f4f7}.msg.customer{justify-self:start}.msg.worker{justify-self:end;background:#e9f8ef}.msg b{display:block;font-size:12px;color:var(--purple)}.msg p{margin:3px 0}.msg small{color:var(--muted);font-size:10px}.table-wrap{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:auto}table{width:100%;border-collapse:collapse;min-width:850px}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #eee;font-size:13px}th{background:#fafafa;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px}.activity-list{display:grid;gap:9px;margin-top:12px}.activity-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}.activity-item strong{display:block}.activity-item small{color:var(--muted)}.empty{text-align:center;color:var(--muted);padding:35px}.hidden{display:none!important}@media(max-width:1000px){.admin-stats{grid-template-columns:repeat(3,1fr)}.chat-admin-layout{grid-template-columns:1fr}.chat-threads{max-height:330px}.grid-2{grid-template-columns:1fr}}@media(max-width:600px){.admin-main{padding-top:20px}.admin-stats{grid-template-columns:repeat(2,1fr)}.admin-nav{min-height:62px}.section-head{align-items:flex-start;flex-direction:column}.admin-listing{grid-template-columns:1fr}.admin-panel{padding:16px}.mini-grid{grid-template-columns:1fr}}
+
+/* ===== Responsive Admin Upgrade ===== */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+img{max-width:100%;height:auto}
+button,input,select,textarea{max-width:100%}
+.admin-nav{flex-wrap:wrap;padding:10px 0}
+.admin-nav .admin-logo{min-width:0;display:flex;align-items:center}
+.admin-nav .admin-logo img{max-width:150px;object-fit:contain}
+.admin-nav>div{display:flex;align-items:center;min-width:0}
+.admin-nav>div strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.admin-nav>.admin-btn{flex:0 0 auto}
+.admin-tabs{scrollbar-width:thin;-webkit-overflow-scrolling:touch;touch-action:pan-x}
+.admin-tabs .tab{flex:0 0 auto}
+.table-wrap{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-wrap table{min-width:760px}
+.chat-admin-layout{width:100%;max-width:100%}
+.chat-threads{min-width:0}
+.chat-viewer{min-width:0;overflow:hidden}
+.chat-meta{overflow-wrap:anywhere;word-break:break-word}
+.messages{min-width:0;overflow-x:hidden}
+.msg{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.msg p{white-space:pre-wrap}
+.admin-actions .admin-btn{min-height:40px}
+.admin-input{min-height:46px}
+.admin-btn{min-height:42px}
+@media(max-width:1000px){
+  .admin-container{width:min(100% - 28px,1250px)}
+  .admin-header{position:sticky}
+  .admin-nav{gap:10px}
+  .admin-nav .admin-logo{margin-right:auto}
+  .admin-nav>div{order:3;width:100%;justify-content:flex-start;padding-bottom:2px}
+  .admin-nav>.admin-btn{margin-left:auto}
+  .admin-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .chat-admin-layout{grid-template-columns:1fr;min-height:0}
+  .chat-threads{max-height:280px}
+  .chat-viewer{min-height:520px}
+  .grid-2{grid-template-columns:1fr}
+}
+@media(max-width:650px){
+  .admin-container{width:calc(100% - 20px)}
+  .admin-main{padding:16px 0 40px}
+  .admin-nav{min-height:58px;padding:7px 0}
+  .admin-nav .admin-logo img{height:36px!important;max-width:125px}
+  .admin-nav>div{font-size:12px}
+  .admin-badge{font-size:9px;padding:4px 7px;margin-left:6px}
+  .admin-nav>.admin-btn{padding:9px 11px;font-size:12px;min-height:38px}
+  .admin-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .admin-stat{padding:12px;min-width:0}
+  .admin-stat strong{font-size:22px;overflow:hidden;text-overflow:ellipsis}
+  .admin-stat span{font-size:10px;white-space:normal}
+  .admin-panel{padding:14px;border-radius:14px}
+  .admin-title{font-size:clamp(27px,9vw,40px)}
+  .section-head{gap:10px;margin-bottom:12px}
+  .section-head h2,.admin-panel h2{font-size:20px}
+  .admin-subtitle{font-size:13px}
+  .admin-tabs{margin-left:-4px;margin-right:-4px;padding:4px 4px 9px}
+  .tab{padding:9px 12px;font-size:12px}
+  .chat-threads{max-height:240px;padding:5px}
+  .chat-thread-admin{padding:11px}
+  .chat-viewer{min-height:480px}
+  .chat-meta{font-size:12px;padding:10px}
+  .messages{padding:5px}
+  .msg{max-width:92%;padding:9px 11px;font-size:13px}
+  .msg b{font-size:10px}
+  .admin-listing{padding:13px}
+  .admin-actions{width:100%}
+  .admin-actions .admin-btn{flex:1 1 auto}
+  .mini-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .mini-card{padding:11px;min-width:0}
+  .mini-card b{font-size:19px;overflow:hidden;text-overflow:ellipsis}
+  .mini-card small{font-size:10px}
+}
+@media(max-width:380px){
+  .admin-container{width:calc(100% - 14px)}
+  .admin-nav .admin-logo img{max-width:105px}
+  .admin-nav>div strong{font-size:11px}
+  .admin-nav>.admin-btn{padding:8px 9px;font-size:11px}
+  .admin-stats{gap:6px}
+  .admin-stat{padding:10px}
+  .admin-stat strong{font-size:19px}
+  .mini-grid{grid-template-columns:1fr}
+  .admin-actions{display:grid;grid-template-columns:1fr}
+}
+@media(min-width:1200px){
+  .admin-container{width:min(1250px,94%)}
+}
+
+/* SabiLinka responsive hardening */
+*,*::before,*::after{box-sizing:border-box}
+html,body{width:100%;min-width:0;overflow-x:hidden}
+img,svg,video,canvas{max-width:100%;height:auto}
+button,input,select,textarea{max-width:100%;font:inherit}
+@media(max-width:768px){
+.container,.admin-container{width:calc(100% - 28px);max-width:100%}
+.nav,.topbar,.admin-nav,.section-head,.toolbar,.filter-row,.actions,.form-actions{flex-wrap:wrap}
+.nav-links,.nav-actions{max-width:100%;overflow-x:auto}
+.nav-links a,.nav-actions a{white-space:nowrap}
+.search{grid-template-columns:1fr!important}
+.search input,.search select,.search button{width:100%;min-width:0}
+.form-grid,.form-row,.profile-grid,.cards,.listing-grid,.results-grid,.business-grid{grid-template-columns:1fr!important}
+.card,.listing-card,.business-card,.profile-card,.panel,.admin-panel{min-width:0}
+.listing-card,.business-card,.request-row,.listing-row-dash,.admin-listing{flex-direction:column;align-items:stretch}
+.listing-actions,.admin-actions,.share-row{width:100%;flex-wrap:wrap}
+.admin-tabs{width:100%;overflow-x:auto;flex-wrap:nowrap}
+.admin-tabs .tab{white-space:nowrap}
+.admin-search{width:100%;max-width:none}
+.chat-layout{min-width:0}.chat-viewer{min-width:0}
+.chat-form{display:flex;gap:7px}.chat-form input{flex:1 1 auto;width:auto}
+.service-map{width:100%;max-width:100%}
+.portfolio-grid,.portfolio-preview{grid-template-columns:repeat(2,minmax(0,1fr))}
+.portfolio-grid img,.portfolio-preview img{width:100%;height:clamp(100px,28vw,160px);object-fit:cover}
+.messages{max-height:55vh;overflow-y:auto}
+}
+@media(max-width:480px){
+.container,.admin-container{width:calc(100% - 20px)}
+.btn{width:100%}.btn-small,.admin-btn.tab{width:auto}
+.portfolio-grid,.portfolio-preview{gap:7px}
+.portfolio-grid img,.portfolio-preview img{height:105px}
+.admin-stats,.stat-grid,.mini-grid{grid-template-columns:1fr 1fr!important}
+.admin-actions{display:grid;grid-template-columns:1fr 1fr}
+.admin-actions .admin-btn:last-child{grid-column:1/-1}
+}
+@media(max-width:360px){
+.admin-stats,.stat-grid,.mini-grid{grid-template-columns:1fr!important}
+.portfolio-grid,.portfolio-preview{grid-template-columns:1fr 1fr}
+.portfolio-grid img,.portfolio-preview img{height:95px}
+}
+
+
+/* Professional admin responsive pass */
+html,body{min-width:0;overflow-x:hidden}
+.admin-header{backdrop-filter:saturate(140%) blur(8px)}
+.admin-nav{min-width:0}
+.admin-nav>div{min-width:0}
+.admin-nav>div strong{overflow-wrap:anywhere}
+.admin-main{min-width:0}
+.admin-panel,.table-wrap,.chat-admin-layout{min-width:0}
+.table-wrap{-webkit-overflow-scrolling:touch}
+table{min-width:760px}
+.chat-threads,.chat-viewer,.messages{min-width:0}
+.msg{overflow-wrap:anywhere}
+.admin-tabs{scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tab{min-height:42px}
+.admin-input,.admin-btn{min-height:46px}
+@media(max-width:1000px){
+  .admin-container{width:calc(100% - 28px)}
+  .grid-2{grid-template-columns:1fr}
+  .chat-admin-layout{grid-template-columns:1fr}
+}
+@media(max-width:650px){
+  .admin-container{width:calc(100% - 20px)}
+  .admin-header{position:sticky}
+  .admin-main{padding-top:14px}
+  .login-card{margin:20px auto}
+  .section-head{align-items:flex-start;flex-direction:column}
+  .section-head>.admin-btn{width:100%}
+  .section-head .admin-btn{align-self:stretch}
+  .admin-tabs{margin-bottom:14px}
+  .table-wrap{border-radius:12px}
+  table{min-width:720px}
+  th,td{padding:10px;font-size:12px}
+  .chat-viewer{min-height:440px}
+  .messages{min-height:300px}
+}
+@media(max-width:420px){
+  .admin-container{width:calc(100% - 14px)}
+  .admin-nav{gap:7px}
+  .admin-nav>div{order:3;width:100%}
+  .admin-nav>.admin-btn{padding:8px 10px}
+  .admin-title{font-size:27px}
+  .admin-panel{padding:13px}
+  .admin-actions{grid-template-columns:1fr!important}
+  .admin-actions .admin-btn{width:100%}
+  .mini-grid{grid-template-columns:1fr!important}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+
+
+/* ===== Final Admin Dashboard Responsive / Professional Layer ===== */
+.admin-header{box-shadow:0 1px 0 rgba(16,24,40,.04)}
+.admin-nav{gap:12px}
+.admin-logo{flex:0 0 auto}
+.admin-nav>div{flex:1 1 auto}
+.admin-nav>.admin-btn{white-space:nowrap}
+.admin-main{min-height:calc(100vh - 72px)}
+.admin-panel{overflow:hidden}
+.admin-tabs{position:sticky;top:72px;z-index:10;background:rgba(247,247,251,.94);backdrop-filter:blur(10px);border-radius:14px}
+.tab-panel{min-width:0}
+.section-head>div{min-width:0}
+.section-head h2,.section-head p{overflow-wrap:anywhere}
+.admin-listing>div:first-child{min-width:0}
+.admin-listing-name,.admin-meta{overflow-wrap:anywhere}
+.admin-actions .admin-btn{white-space:nowrap}
+.chat-admin-layout{align-items:stretch}
+.chat-threads{overscroll-behavior:contain}
+.chat-thread-admin{min-width:0;overflow:hidden}
+.chat-thread-admin strong,.chat-thread-admin span,.chat-thread-admin small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chat-viewer{overflow:hidden}
+.chat-meta a{overflow-wrap:anywhere}
+.messages{overscroll-behavior:contain}
+.activity-list{min-width:0}
+.activity-item{overflow-wrap:anywhere}
+
+@media (max-width: 900px){
+  .admin-nav{min-height:66px}
+  .admin-main{padding-top:22px}
+  .admin-tabs{top:66px}
+  .admin-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .admin-stat{min-width:0}
+  .admin-stat strong{font-size:24px}
+  .admin-listing{grid-template-columns:1fr}
+  .admin-listing .admin-actions{justify-content:flex-start}
+}
+
+@media (max-width: 680px){
+  .admin-header{position:sticky;top:0}
+  .admin-nav{min-height:60px;padding:8px 0;gap:8px}
+  .admin-nav .admin-logo{margin-right:auto}
+  .admin-nav .admin-logo img{height:34px!important;max-width:118px}
+  .admin-nav>div{order:3;flex:1 0 100%;width:100%;padding:0 2px 2px}
+  .admin-nav>div strong{font-size:12px}
+  .admin-badge{font-size:9px;padding:3px 7px}
+  .admin-nav>.admin-btn{font-size:12px;min-height:40px;padding:8px 11px}
+  .admin-main{padding:14px 0 34px}
+  .admin-tabs{top:60px;margin:0 -2px 14px;padding:5px 4px 8px;border:1px solid var(--line);box-shadow:0 5px 18px rgba(16,24,40,.06)}
+  .tab{min-height:40px;padding:8px 12px;font-size:12px}
+  .admin-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
+  .admin-stat{padding:12px;border-radius:13px}
+  .admin-stat strong{font-size:21px}
+  .admin-stat span{font-size:10px}
+  .admin-panel{padding:14px;border-radius:14px}
+  .section-head{margin:4px 0 12px;gap:10px}
+  .section-head>.admin-btn{width:100%}
+  .grid-2{gap:10px}
+  .mini-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .mini-card{padding:11px}
+  .mini-card b{font-size:18px}
+  .chat-admin-layout{grid-template-columns:1fr;gap:10px}
+  .chat-threads{max-height:250px;border-radius:14px;padding:5px}
+  .chat-thread-admin{padding:11px}
+  .chat-viewer{min-height:0;height:min(68vh,560px);border-radius:14px}
+  .chat-meta{margin:8px 8px 0;padding:10px;font-size:12px}
+  .messages{padding:7px;min-height:0}
+  .msg{max-width:92%;font-size:13px}
+  .admin-listing{padding:13px;border-radius:13px}
+  .admin-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:7px}
+  .admin-actions .admin-btn{width:100%;min-width:0}
+  .activity-item{padding:11px}
+  .table-wrap{overflow:visible;border:0;background:transparent;box-shadow:none}
+  .table-wrap table{min-width:0;width:100%;display:block}
+  .table-wrap thead{display:none}
+  .table-wrap tbody{display:grid;gap:9px}
+  .table-wrap tr{display:grid;gap:0;background:#fff;border:1px solid var(--line);border-radius:13px;padding:8px 12px;box-shadow:0 4px 16px rgba(16,24,40,.04)}
+  .table-wrap td{display:grid;grid-template-columns:minmax(82px,34%) 1fr;gap:10px;align-items:start;border:0;padding:8px 0;font-size:12px;overflow-wrap:anywhere}
+  .table-wrap td+td{border-top:1px solid #eef0f3}
+  .table-wrap td::before{content:attr(data-label);font-weight:800;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.45px}
+  .table-wrap td:only-child{display:block;text-align:center}
+  .table-wrap td:only-child::before{display:none}
+}
+
+@media (max-width: 420px){
+  .admin-container{width:calc(100% - 14px)}
+  .admin-nav .admin-logo img{max-width:104px}
+  .admin-nav>div strong{font-size:11px}
+  .admin-nav>.admin-btn{font-size:11px;padding:8px 9px}
+  .admin-tabs{top:60px}
+  .admin-stats{gap:6px}
+  .admin-stat{padding:10px}
+  .admin-stat strong{font-size:19px}
+  .admin-stat span{font-size:9px}
+  .mini-grid{grid-template-columns:1fr!important}
+  .admin-actions{grid-template-columns:1fr!important}
+  .chat-viewer{height:65vh}
+  .msg{max-width:96%}
+  .table-wrap td{grid-template-columns:minmax(72px,31%) 1fr}
+}
+
+@media (max-width: 340px){
+  .admin-nav .admin-logo img{max-width:92px}
+  .admin-nav>.admin-btn{padding:7px 8px}
+  .admin-title{font-size:25px}
+  .admin-stat strong{font-size:18px}
+}
+
+
+/* ============================================================
+   SABILINKA PROFESSIONAL RESPONSIVE + ACCESSIBILITY LAYER
+   ============================================================ */
+
+:root {
+  --sl-content-max: 1240px;
+  --sl-gutter: clamp(16px, 3vw, 32px);
+  --sl-radius: 14px;
+  --sl-control-h: 46px;
+}
+
+/* Prevent horizontal overflow without hiding focus outlines. */
+html { overflow-x: hidden; scroll-behavior: smooth; }
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
+}
+img, svg, video, canvas { max-width: 100%; }
+button, input, select, textarea { max-width: 100%; }
+input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+
+/* Consistent keyboard focus. */
+:where(a, button, input, select, textarea, [role="button"], [tabindex]):focus-visible {
+  outline: 3px solid color-mix(in srgb, currentColor 35%, transparent);
+  outline-offset: 3px;
+}
+
+/* Better tap targets. */
+:where(button, [type="button"], [type="submit"], [type="reset"], a.btn, .btn) {
+  min-height: 44px;
+}
+
+/* Keep media from causing layout shifts. */
+img[width][height] { height: auto; }
+
+/* Main content width. */
+:where(.container, .admin-container, .app-container, main.container) {
+  width: min(100% - (var(--sl-gutter) * 2), var(--sl-content-max));
+  margin-inline: auto;
+}
+
+/* Long text should not break cards/layouts. */
+:where(.card, .business-card, .listing-card, .profile-card, .dashboard-card,
+       .admin-card, .stat-card, .chat-panel, .chat-list, .modal, .dialog) {
+  min-width: 0;
+}
+:where(h1,h2,h3,h4,h5,h6,p,a,span,td,th,label) {
+  overflow-wrap: anywhere;
+}
+
+/* Form controls. */
+:where(input, select, textarea) {
+  min-height: var(--sl-control-h);
+  border-radius: 10px;
+}
+textarea { min-height: 110px; resize: vertical; }
+
+/* Buttons: don't force every action to full width. */
+:where(.btn, button) { box-sizing: border-box; }
+@media (max-width: 600px) {
+  :where(form .btn-primary, form .btn-submit, form button[type="submit"]) {
+    width: 100%;
+  }
+}
+
+/* Responsive grids without excessive breakpoint overrides. */
+:where(.grid, .cards-grid, .listing-grid, .business-grid, .category-grid) {
+  min-width: 0;
+}
+@media (max-width: 900px) {
+  :where(.cards-grid, .listing-grid, .business-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  :where(.cards-grid, .listing-grid, .business-grid, .category-grid) {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tables: make data readable on phones. */
+.table-responsive, .table-wrap, .admin-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+:where(table) { min-width: 680px; }
+@media (max-width: 640px) {
+  :where(table) { font-size: .88rem; }
+  :where(th, td) { padding: 10px 8px; }
+}
+
+/* Mobile navigation: keep it inside the viewport. */
+@media (max-width: 767px) {
+  :where(.nav, .navbar, .header-nav, .main-nav) {
+    max-width: 100%;
+  }
+  :where(.nav-menu, .mobile-menu, .dropdown-menu) {
+    max-width: calc(100vw - 24px);
+  }
+}
+
+/* Header actions should never create a second ugly line. */
+@media (max-width: 520px) {
+  :where(.header, .site-header, .app-topbar, .admin-header) {
+    gap: 10px;
+  }
+  :where(.header .container, .site-header .container, .app-topbar .container,
+         .admin-header .container) {
+    min-width: 0;
+  }
+  :where(.logo, .brand, .brand-name) {
+    min-width: 0;
+    max-width: 65vw;
+  }
+}
+
+/* Mobile dashboard: avoid cramped sidebars. */
+@media (max-width: 767px) {
+  :where(.sidebar, .dashboard-sidebar, .app-sidebar) {
+    max-width: 100%;
+  }
+  :where(.dashboard-layout, .app-layout, .admin-layout) {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Chat: mobile should show one usable conversation at a time. */
+@media (max-width: 767px) {
+  :where(.chat-layout, .chat-admin-layout, .chat-container) {
+    grid-template-columns: 1fr !important;
+    min-height: 0 !important;
+  }
+  :where(.chat-list, .chat-sidebar) {
+    max-height: 42vh;
+    overflow-y: auto;
+  }
+  :where(.chat-panel, .conversation, .chat-window) {
+    min-height: 55vh;
+    max-height: none;
+  }
+  :where(.chat-input, .message-composer, .chat-composer) {
+    display: flex;
+    gap: 8px;
+    align-items: flex-end;
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+  :where(.chat-input input, .message-composer input, .chat-composer input,
+         .chat-input textarea, .message-composer textarea) {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  :where(.chat-input button, .message-composer button, .chat-composer button) {
+    flex: 0 0 auto;
+    min-width: 44px;
+  }
+}
+
+/* Modal/dialog usability on small screens. */
+:where(.modal, .modal-content, .dialog, .dialog-content) {
+  max-width: min(94vw, 680px);
+}
+@media (max-width: 600px) {
+  :where(.modal, .dialog) {
+    padding: 12px;
+  }
+  :where(.modal-content, .dialog-content) {
+    width: 100%;
+    max-height: calc(100dvh - 24px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+/* Registration/long forms: readable width and spacing. */
+:where(.form-grid, .registration-grid, .form-row) {
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  :where(.form-grid, .registration-grid, .form-row) {
+    grid-template-columns: 1fr !important;
+  }
+  :where(.form-section, .form-card) {
+    padding: 16px;
+  }
+}
+
+/* Portfolio/gallery. */
+@media (max-width: 520px) {
+  :where(.portfolio-grid, .gallery-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px;
+  }
+}
+
+/* Stats: keep compact on phones. */
+@media (max-width: 520px) {
+  :where(.stats, .stat-grid, .dashboard-stats, .admin-stats) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Avoid content being hidden behind a fixed bottom element. */
+@media (max-width: 767px) {
+  :where(.bottom-nav, .mobile-bottom-nav, .app-bottom-nav) {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  body:has(:where(.bottom-nav, .mobile-bottom-nav, .app-bottom-nav)) {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Better PWA/mobile viewport behavior. */
+@supports (height: 100dvh) {
+  :where(.full-height, .app-shell, .dashboard-shell) {
+    min-height: 100dvh;
+  }
+}
+
+/* Reduce motion for accessibility. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* Toast notifications used by the JS layer. */
+.sl-toast-region {
+  position: fixed;
+  z-index: 2147483000;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  display: grid;
+  gap: 10px;
+  width: min(380px, calc(100vw - 32px));
+  pointer-events: none;
+}
+.sl-toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 15px;
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 12px;
+  background: Canvas;
+  color: CanvasText;
+  box-shadow: 0 12px 35px rgba(0,0,0,.15);
+  animation: sl-toast-in .18s ease-out;
+}
+.sl-toast button {
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  min-height: 32px;
+  min-width: 32px;
+}
+@keyframes sl-toast-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 480px) {
+  .sl-toast-region {
+    left: 12px;
+    right: 12px;
+    width: auto;
+  }
+}
+
+/* Avoid native alert-like oversized action controls in compact areas. */
+:where(.share-actions, .card-actions, .table-actions, .inline-actions) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+
+/* SabiLinka admin final polish */
+:root{--admin-brand:#0aa66f;--admin-ink:#0b1713;--admin-line:#dfe9e4;--admin-bg:#f4f8f6}
+body{background:var(--admin-bg)!important;color:var(--admin-ink)!important}
+.admin-header{background:rgba(255,255,255,.94)!important;backdrop-filter:blur(18px);box-shadow:0 2px 18px rgba(8,38,27,.04)}
+.admin-panel,.admin-stat,.admin-card,.admin-table-wrap{border-color:var(--admin-line)!important;border-radius:20px!important;box-shadow:0 12px 36px rgba(7,42,29,.07)!important}
+.admin-btn{background:linear-gradient(135deg,#0aa66f,#078f61)!important;border-radius:12px!important;box-shadow:0 8px 20px rgba(10,166,111,.16)}
+.admin-btn.secondary{background:#fff!important;color:#087a53!important;border:1px solid #cbdad4!important;box-shadow:none!important}
+.admin-input,.admin-select,.admin-textarea{border-color:#d7e5df!important;border-radius:12px!important}
+.admin-input:focus,.admin-select:focus,.admin-textarea:focus{border-color:#72bda2!important;box-shadow:0 0 0 4px rgba(10,166,111,.14)!important;outline:0}
+.admin-badge{background:#eaf8f2!important;color:#087a53!important}

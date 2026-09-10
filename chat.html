@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>(function(){var preview=location.protocol==="file:";var base=preview?"./" : "/";document.write("<base href=\""+base+"\">");})();</script>
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./favicon-180.png">
+<meta name="application-name" content="SabiLinka">
+
+<title>Messages | SabiLinka</title><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./modern-earnit.css">
+<script src="./js/navigation-fix.js" defer></script>
+<link rel="stylesheet" href="./ui-final.css?v=20260904"><link rel="stylesheet" href="./ui-modern-v2.css?v=20260904-modern2"><link rel="stylesheet" href="./ai-assistant.css?v=20260905"></head>
+<body class="chat-page">
+<div id="sabiBootLoader" class="sabi-boot-loader" role="status" aria-live="polite">
+  <div class="sabi-boot-card">
+    <div class="sabi-boot-logo-wrap"><img class="sabi-boot-logo" src="./sabilinka-logo.png" alt="SabiLinka"></div>
+    <div class="sabi-boot-status">WAKING UP SABILINKA</div>
+    <h1>SabiLinka</h1>
+    <p>Connecting you to trusted local<br class="sabi-boot-break"> professionals.</p>
+    <div class="sabi-boot-progress" aria-hidden="true"><span></span></div>
+    <small>CONNECT. FIND. GROW.</small>
+  </div>
+</div>
+
+<header class="nav"><div class="container navin"><a class="logo logoImage" href="/"><img src="./sabilinka-logo.png" alt="SabiLinka"></a><nav class="links"><a href="/">Home</a><a href="/services.html">Services</a><a href="/businesses.html">Businesses</a><a href="/professionals.html">Professionals</a></nav><div class="actions"><button class="menu" type="button" aria-label="Open navigation menu">☰</button></div></div></header>
+<main class="chat-app container">
+  <section class="chat-list-panel">
+    <div class="chat-notification-strip"><span>📲 Want alerts for new messages?</span><button type="button" class="btn outline" data-enable-notifications>Enable notifications</button><small data-push-status></small></div>
+    <div class="chat-panel-head"><div><h1>Chats</h1><p>Messages</p></div><a class="chat-new-link" href="/services.html">+ New chat</a></div>
+    <div id="chatList" class="chat-list"></div>
+  </section>
+  <section id="chatWindow" class="chat-window">
+    <div class="wa-header"><button id="backToChats" class="wa-back" type="button" aria-label="Back to chats">‹</button><span class="chat-avatar large" id="chatAvatar">S</span><div class="wa-head-copy"><strong id="chatTitle">SabiLinka Chat</strong><small><span class="chat-status-dot"></span><span id="chatSubtitle">Secure conversation</span></small></div><span class="chat-secure-badge" title="Your conversation is protected">🔒</span></div>
+    <div class="chat-location" id="chatAddress">Service address</div>
+    <div id="chatMessages" class="wa-messages"></div>
+    <div class="wa-composer"><input id="chatDocument" type="file" hidden accept=".pdf,.doc,.docx,.xls,.xlsx,.txt,.csv,.zip,image/jpeg,image/png,image/webp"><button id="attachChat" class="wa-tool" type="button" aria-label="Attach document" title="Attach document">📎</button><div class="wa-compose-main"><div id="chatAttachmentPreview" class="chat-attachment-preview" hidden></div><textarea id="chatInput" rows="1" placeholder="Write a message…" aria-label="Message"></textarea></div><button id="sendChat" class="wa-send" type="button" aria-label="Send message"><span>➤</span></button></div>
+  </section>
+</main>
+<footer><div class="container foot"><div><div class="logo logoImage"><img src="./sabilinka-logo.png" alt="SabiLinka"></div><p>Trusted local services, businesses and professionals across Nigeria.</p></div></div></footer>
+<script src="./menu.js?v=20260826"></script><script src="./chat.js?v=20260826-full7"></script>
+<script src="./push-notifications.js?v=20260824-push-fix2" defer></script><script src="./boot.js?v=20260903" defer></script><script src="./ui-final.js?v=20260904" defer></script><script src="./ai-assistant.js?v=20260905-f2" defer></script></body></html>

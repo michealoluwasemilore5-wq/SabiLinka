@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>(function(){var preview=location.protocol==="file:";var base=preview?"./" : "/";document.write("<base href=\""+base+"\">");})();</script>
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./favicon-180.png">
+<meta name="application-name" content="SabiLinka">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>SabiLinka — Full Admin Control Center</title><link rel="stylesheet" href="./admin.css"><link rel="stylesheet" href="./ui-modern-v2.css?v=20260904-modern2"><link rel="stylesheet" href="./ai-assistant.css?v=20260905"></head>
+<body>
+<div id="sabiBootLoader" class="sabi-boot-loader" role="status" aria-live="polite">
+  <div class="sabi-boot-card">
+    <div class="sabi-boot-logo-wrap"><img class="sabi-boot-logo" src="./sabilinka-logo.png" alt="SabiLinka"></div>
+    <div class="sabi-boot-status">WAKING UP SABILINKA</div>
+    <h1>SabiLinka</h1>
+    <p>Connecting you to trusted local<br class="sabi-boot-break"> professionals.</p>
+    <div class="sabi-boot-progress" aria-hidden="true"><span></span></div>
+    <small>CONNECT. FIND. GROW.</small>
+  </div>
+</div>
+
+<header class="admin-header"><div class="admin-container admin-nav"><a class="admin-logo" href="./index.html"><img src="./icons/icon-512.png" alt="SabiLinka" style="height:42px"></a><div><strong>Admin Control Center</strong><span class="admin-badge">PRIVATE</span></div><button class="admin-btn secondary" data-admin-action="logout">Logout</button></div></header>
+<main class="admin-main"><div class="admin-container">
+<section id="loginBox" class="admin-panel login-card"><p class="admin-eyebrow">SECURE PRIVATE AREA</p><h1 class="admin-title">Everything happening on SabiLinka</h1><p class="admin-subtitle">Monitor customers, workers, listings, referrals, conversations and every chat message from one place.</p><form id="login" class="admin-form" novalidate><input id="email" class="admin-input" type="email" placeholder="Admin email" autocomplete="username"><small id="emailError" class="field-error"></small><input id="password" class="admin-input" type="password" placeholder="Admin password" autocomplete="current-password"><small id="passwordError" class="field-error"></small><button id="loginBtn" class="admin-btn" type="submit">Open Admin Dashboard</button><p id="loginMsg" class="admin-message"></p></form></section>
+<section id="dashboard" class="hidden">
+<div id="stats" class="admin-stats"></div>
+<nav class="admin-tabs"><button class="tab active" data-tab="overview">Overview</button><button class="tab" data-tab="chats">All Chats</button><button class="tab" data-tab="users">Customers & Workers</button><button class="tab" data-tab="listings">Listings</button><button class="tab" data-tab="activity">Live Activity</button><button class="tab" data-tab="health">System Health</button></nav>
+<section id="tab-overview" class="tab-panel"><div class="grid-2"><div class="admin-panel"><h2>Platform summary</h2><div id="overviewCards" class="mini-grid"></div></div><div class="admin-panel"><h2>Latest activity</h2><div id="overviewActivity" class="activity-list"></div></div></div></section>
+<section id="tab-chats" class="tab-panel hidden"><div class="section-head"><div><p class="admin-eyebrow">CUSTOMER ↔ WORKER</p><h2>All chats</h2><p class="admin-subtitle">See who is talking to whom, the service involved, location and the complete message history.</p></div><button class="admin-btn light" data-admin-action="load-chats">Refresh</button></div><div class="chat-admin-layout"><div id="chatThreads" class="chat-threads"></div><div id="chatViewer" class="admin-panel chat-viewer"><div class="empty">Select a conversation to view the complete chat.</div></div></div></section>
+<section id="tab-users" class="tab-panel hidden"><div class="section-head"><div><p class="admin-eyebrow">ACCOUNTS</p><h2>Customers & workers</h2></div><button class="admin-btn light" data-admin-action="load-users">Refresh</button></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Verified</th><th>Listings</th><th>Chats</th><th>Messages</th><th>Joined</th></tr></thead><tbody id="usersBody"></tbody></table></div></section>
+<section id="tab-listings" class="tab-panel hidden"><div class="section-head"><div><p class="admin-eyebrow">SERVICES</p><h2>All listings</h2></div><button class="admin-btn light" data-admin-action="load-listings">Refresh</button></div><div id="table" class="admin-list"></div></section>
+
+<section id="tab-activity" class="tab-panel hidden"><div class="section-head"><div><p class="admin-eyebrow">AUDIT FEED</p><h2>Everything happening</h2><p class="admin-subtitle">Registrations, listings and chat messages in one chronological feed.</p></div><button class="admin-btn light" data-admin-action="load-activity">Refresh</button></div><div id="activityFeed" class="activity-list large"></div></section><section id="tab-health" class="tab-panel hidden"><div class="section-head"><div><p class="admin-eyebrow">OWNER ONLY</p><h2>System Health</h2><p class="admin-subtitle">Private diagnostics for the website owner. Secrets are never displayed here.</p></div><button class="admin-btn light" data-admin-action="load-health">Refresh</button></div><div id="systemHealth" class="grid-2"><div class="admin-panel"><h3>Loading system checks…</h3><p class="admin-subtitle">Checking database, configuration and email services.</p></div></div></section>
+</section></div></main><script src="./admin.js"></script><script src="./boot.js?v=20260903" defer></script><script src="./ai-assistant.js?v=20260905-f2" defer></script></body></html>

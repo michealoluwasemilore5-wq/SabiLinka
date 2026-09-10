@@ -1,0 +1,293 @@
+:root{
+  --p:#18a66a;--p2:#0b7b4e;--ink:#0b1512;--muted:#68756f;--bg:#f6f8f7;--surface:#fff;--line:#e5ebe8;--soft:#eaf7f1;
+  --radius:22px;--shadow:0 18px 55px rgba(10,32,23,.08)
+}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+.container{width:min(1240px,92%)}
+.nav{background:rgba(255,255,255,.92);backdrop-filter:blur(18px);border-bottom:1px solid rgba(16,35,29,.07)}
+.navin{height:76px}.links{gap:2px}.links a{font-size:14px;padding:10px 13px;color:#4a5752}.links a:hover{background:#eff8f4;color:var(--p2)}
+.actions .btn{border-radius:999px;padding:11px 18px}.actions .primary{box-shadow:0 8px 20px rgba(24,166,106,.22)}
+.menu{border-radius:14px;background:var(--soft)}
+.hero{padding:74px 0 86px;background:radial-gradient(circle at 75% 20%,rgba(24,166,106,.16),transparent 34%),linear-gradient(180deg,#fff 0%,#f5faf7 100%);overflow:hidden}
+.heroGrid{grid-template-columns:minmax(0,1.04fr) minmax(360px,.96fr);gap:72px}.hero h1{font-size:clamp(46px,6.2vw,78px);letter-spacing:-4px;max-width:760px;margin:18px 0 20px}.hero h1 span{color:var(--p)}.hero p{font-size:19px;max-width:650px;color:#5e6c66}
+.tag{background:#e8f8f0;color:#087b4f;border:1px solid #d5eee2;padding:7px 11px}.search{border-radius:18px;padding:7px;box-shadow:0 20px 45px rgba(13,47,32,.12);border:1px solid #e1e9e5;max-width:720px}.search input,.search select{font-size:15px}.search .btn{border-radius:14px}
+.hero .btn{border-radius:999px;padding:13px 20px}.hero .outline{margin-left:6px}
+.visual{height:470px;border:0;border-radius:34px;background:linear-gradient(145deg,#dff7eb,#f7fbf9 62%,#d6f2e5);position:relative;box-shadow:var(--shadow);overflow:hidden}.visual:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(24,166,106,.12);top:-60px;right:-40px}.mock{width:78%;border-radius:25px;padding:26px;box-shadow:0 28px 60px rgba(9,45,34,.16);position:relative}.mock .card{border-radius:17px;box-shadow:none;background:#f8fbfa;margin-top:18px}.mock .mini-stat{display:flex;justify-content:space-between;gap:10px;margin:12px 0}.mock .mini-stat div{background:#fff;border:1px solid #e8eeeb;border-radius:14px;padding:13px;flex:1}.mock .mini-stat b{display:block;font-size:20px}
+.section{padding:82px 0}.section.alt{background:#fff}.head h2{font-size:38px;letter-spacing:-1.8px}.head p{max-width:650px}.grid{gap:18px}.card{border-radius:20px;border:1px solid #e5ebe8;box-shadow:0 8px 30px rgba(12,40,28,.055);padding:21px}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(12,40,28,.1)}.pic{height:145px;border-radius:17px;background:linear-gradient(135deg,#effaf5,#dff4e9);font-size:48px}.card .btn{border-radius:12px}
+.stat{border-radius:18px;box-shadow:0 8px 30px rgba(12,40,28,.05)}
+.cta{border-radius:28px;background:linear-gradient(135deg,#0c7b50,#18a66a);box-shadow:0 20px 50px rgba(10,123,78,.2);padding:50px}.cta h2{font-size:38px;letter-spacing:-1.5px}
+footer{background:#071712;padding:65px 0}.foot a{color:#b8c9c2}.foot a:hover{color:#fff}
+.page{padding:68px 0}.page h1{font-size:clamp(40px,5vw,62px)}.filters{background:#fff;border:1px solid var(--line);padding:12px;border-radius:18px;box-shadow:0 10px 30px rgba(12,40,28,.05)}
+.auth{background:radial-gradient(circle at 50% 0,#e7f8ef,transparent 42%)}.authbox{border-radius:25px;box-shadow:var(--shadow)}
+.dash{background:#f6f8f7}.side{padding:24px;border-right:1px solid var(--line)}.side a{border-radius:12px}.main{padding:42px}.stats{gap:18px}
+.mobile{border-left:1px solid var(--line)}
+@media(max-width:950px){.heroGrid{grid-template-columns:1fr;gap:35px}.visual{height:380px}.hero h1{letter-spacing:-2.5px}.section{padding:65px 0}}
+@media(max-width:620px){.hero{padding:50px 0 60px}.hero h1{font-size:44px;letter-spacing:-2.2px}.hero p{font-size:17px}.visual{height:330px}.mock{width:88%;padding:20px}.section{padding:55px 0}.head h2,.cta h2{font-size:30px}.cta{padding:32px;border-radius:22px}.page{padding:48px 0}}
+.google-auth-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;position:relative;background:#fff!important;color:#202124!important;border:1px solid #dadce0!important;font-weight:700;min-height:48px;padding:0 48px 0 18px!important;border-radius:10px!important;box-shadow:0 1px 2px rgba(0,0,0,.08);transition:background .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.google-auth-btn:hover{background:#f8f9fa!important;border-color:#c9ced3!important;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.google-auth-btn:active{transform:translateY(1px)}
+.google-auth-btn:disabled{opacity:.85;cursor:wait}
+.google-logo-wrap{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;flex:0 0 20px}
+.google-logo-wrap img{display:block;width:20px;height:20px;object-fit:contain}
+.google-btn-label{line-height:1}
+.google-spinner{position:absolute;right:16px;width:18px;height:18px;border:2px solid #dfe3e7;border-top-color:#4285f4;border-radius:50%;opacity:0;transform:scale(.75);transition:opacity .18s ease,transform .18s ease;animation:google-spin .7s linear infinite}
+.google-auth-btn.is-loading .google-spinner{opacity:1;transform:scale(1)}
+@keyframes google-spin{to{transform:rotate(360deg)}}
+.google-auth-divider{display:flex;align-items:center;gap:10px;margin:16px 0;color:#777;font-size:12px;font-weight:800}
+.google-auth-divider:before,.google-auth-divider:after{content:"";height:1px;background:#e5e7eb;flex:1}.google-auth-divider span{padding:0 4px}
+
+/* SabiLinka homepage visual refresh — light marketplace design. */
+.sabi-home{--sabi-navy:#087f5b;--sabi-navy2:#111d34;--sabi-card:#1c2940;--sabi-green:#12bd82;--sabi-green2:#0aa96f;--sabi-text:#f4f7fb;--sabi-muted:#9aa9bf;background:var(--sabi-navy);color:var(--sabi-text)}
+.sabi-home .sabi-home-nav{background:rgba(11,19,38,.96);border-bottom:1px solid rgba(160,180,210,.12);backdrop-filter:blur(16px)}
+.sabi-home .sabi-home-nav .links a{color:#c4cede}.sabi-home .sabi-home-nav .links a:hover{background:#17243c;color:#fff}.sabi-home .sabi-home-nav .outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.22)}.sabi-home .sabi-home-nav .primary{background:var(--sabi-green);box-shadow:none}.sabi-home .sabi-home-nav .menu{background:#18253d;color:#fff}.sabi-home .mobile{background:#0e1830;color:#fff;border-left-color:rgba(255,255,255,.1)}.sabi-home .mobile a{color:#eaf0f7}.sabi-home .mobile-install-btn{background:#17243c;color:#fff;border-color:#2b3b57}
+.sabi-hero{background:radial-gradient(circle at 78% 10%,rgba(18,189,130,.13),transparent 30%),linear-gradient(180deg,#087f5b 0%,#0b1529 58%,#101b31 100%);padding:82px 0 66px;overflow:hidden}.sabi-hero-inner{text-align:center;max-width:900px}.sabi-kicker{display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;border-radius:999px;background:rgba(18,189,130,.11);border:1px solid rgba(18,189,130,.25);color:#42d99f;font-size:12px;font-weight:850;letter-spacing:.1px}.sabi-hero h1{font-size:clamp(44px,7vw,78px);line-height:1.02;letter-spacing:-3.8px;margin:20px auto 20px;max-width:900px}.sabi-hero h1 span{color:var(--sabi-green)}.sabi-hero p{max-width:760px;margin:0 auto;color:#a6b3c6;font-size:19px;line-height:1.65}.sabi-search{display:flex;max-width:760px;margin:34px auto 18px;padding:0;background:var(--sabi-card);border:2px solid #30415e;border-radius:18px;overflow:hidden;box-shadow:0 18px 55px rgba(0,0,0,.22)}.sabi-search input,.sabi-search select{background:transparent;color:#e9eef5;padding:19px 18px;font-size:16px;border:0;outline:0}.sabi-search input{flex:1}.sabi-search select{max-width:180px;border-left:1px solid #30415e}.sabi-search select option{background:#17243b;color:#fff}.sabi-search .btn{border-radius:0;padding:0 34px;background:var(--sabi-green);color:#062417;min-width:120px}.sabi-hero-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.sabi-hero-actions .btn{border-radius:12px;padding:13px 21px}.sabi-hero-actions .outline{background:transparent;color:#fff;border-color:#42516a}.sabi-trust-row{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;margin-top:34px;color:#aab7c9;font-size:14px}.sabi-trust-row span:first-child,.sabi-trust-row span::first-letter{color:var(--sabi-green)}
+.sabi-services{background:var(--sabi-navy);padding-top:72px}.sabi-section-heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}.sabi-section-heading h2{margin:10px 0 8px;font-size:40px;letter-spacing:-1.8px;color:#f5f7fb}.sabi-section-heading p{margin:0;color:var(--sabi-muted);font-size:18px}.sabi-section-heading .outline{background:transparent;color:#dce5ef;border-color:#33445f;border-radius:12px}.sabi-section-heading.center{display:block;text-align:center}.sabi-feature-services{display:grid;grid-template-columns:1fr 1fr;gap:18px}.sabi-service-photo{height:190px;border-radius:24px;position:relative;display:flex;align-items:flex-end;padding:22px;overflow:hidden;border:1px solid rgba(255,255,255,.08);box-shadow:0 16px 35px rgba(0,0,0,.2);background-size:cover;background-position:center}.sabi-service-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,14,27,.08),rgba(7,14,27,.78))}.sabi-service-photo span{position:relative;z-index:1;color:#fff;font-size:21px;font-weight:850;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+.service-makeup{background-image:linear-gradient(120deg,#513629,#b98568 45%,#2b1e2b)}.service-electric{background-image:linear-gradient(120deg,#153c55,#1e78a0 45%,#e0aa39)}.service-carpentry{background-image:linear-gradient(120deg,#3e2618,#9b6740 45%,#1b1d22)}.service-plumber{background-image:linear-gradient(120deg,#162a45,#26689b 45%,#b84532)}
+.sabi-category-chips{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:26px auto 22px;max-width:1120px}.sabi-category-chips a{padding:12px 20px;border-radius:999px;background:#18253b;color:#cbd6e5;border:1px solid rgba(255,255,255,.025);font-size:17px;transition:.18s}.sabi-category-chips a:hover{background:#21314b;color:#fff;transform:translateY(-1px)}.sabi-more-btn{display:flex;width:max-content;margin:12px auto 0;padding:13px 22px;border-radius:999px;background:var(--sabi-green);color:#052719;font-weight:900}.sabi-hidden-category-grid{display:none}
+.sabi-trust{background:#0f1a2e;padding-top:78px}.sabi-trust-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.sabi-trust-cards article{background:#1b2840;border:1px solid #2d3c55;border-radius:24px;padding:34px 28px;min-height:280px;text-align:center;box-shadow:0 14px 38px rgba(0,0,0,.12)}.sabi-icon{width:74px;height:74px;border-radius:20px;background:#082e27;color:var(--sabi-green);display:grid;place-items:center;margin:0 auto 24px;font-size:35px}.sabi-trust-cards h3{font-size:25px;margin:0 0 12px}.sabi-trust-cards p{margin:0;color:#9eacc0;font-size:17px;line-height:1.65}
+.sabi-launch{background:var(--sabi-navy);padding-top:75px}.sabi-launch-box{display:grid;grid-template-columns:1fr 220px;gap:28px;align-items:center;background:linear-gradient(135deg,#087e5b,#12bd82);border-radius:28px;padding:45px;box-shadow:0 25px 60px rgba(0,0,0,.22)}.sabi-launch-box h2{font-size:clamp(32px,4vw,48px);line-height:1.05;letter-spacing:-2px;margin:14px 0}.sabi-launch-box h2 span{color:#062c20}.sabi-launch-box p{color:#e4fff4;max-width:700px;font-size:17px}.sabi-launch-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.sabi-launch-actions .btn{background:#fff;color:#087e5b;border-radius:12px}.sabi-launch-actions .outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}.sabi-launch-badge{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:165px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);border-radius:22px}.sabi-launch-badge strong{font-size:32px}.sabi-launch-badge span{font-weight:900;letter-spacing:1px}.sabi-launch-badge small{margin-top:7px;color:#d7fff0}
+.sabi-simple{background:#087f5b}.sabi-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.sabi-steps article{background:#151f34;border:1px solid #293951;border-radius:22px;padding:28px}.sabi-steps b{color:var(--sabi-green);font-size:13px}.sabi-steps h3{font-size:23px;margin:9px 0}.sabi-steps p{color:#9eacc0;margin:0;line-height:1.6}.sabi-final-cta{background:linear-gradient(135deg,#079967,#12bd82);padding:75px 0}.sabi-final-cta .container{text-align:center}.sabi-final-cta h2{font-size:clamp(38px,5vw,60px);margin:15px 0 10px;letter-spacing:-2.5px}.sabi-final-cta p{font-size:19px;color:#e1fff4}.sabi-final-cta .btn{margin:8px 4px;background:#fff;color:#087e5b;border-radius:13px;padding:14px 24px}.sabi-final-cta .outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.sabi-home footer{background:#07101f;border-top:1px solid rgba(255,255,255,.08);color:#91a1b6}.sabi-home footer .logo{color:#fff}.sabi-home footer h4{color:#fff}.sabi-home footer a{color:#aab8ca}.sabi-home footer a:hover{color:#fff}
+@media(max-width:760px){.sabi-hero{padding:58px 0 48px}.sabi-hero h1{font-size:45px;letter-spacing:-2.4px}.sabi-hero p{font-size:17px}.sabi-search{display:grid;grid-template-columns:1fr}.sabi-search select{max-width:none;border-left:0;border-top:1px solid #30415e}.sabi-search .btn{height:56px}.sabi-trust-row{gap:14px;font-size:13px}.sabi-section-heading{display:block}.sabi-section-heading h2{font-size:33px}.sabi-section-heading .btn{margin-top:15px}.sabi-feature-services{gap:10px}.sabi-service-photo{height:145px;padding:15px;border-radius:18px}.sabi-service-photo span{font-size:15px}.sabi-category-chips{gap:9px}.sabi-category-chips a{font-size:15px;padding:10px 15px}.sabi-trust-cards,.sabi-steps{grid-template-columns:1fr}.sabi-trust-cards article{min-height:0;padding:28px 22px}.sabi-launch-box{grid-template-columns:1fr;padding:28px}.sabi-launch-badge{min-height:125px}.sabi-launch-box h2{font-size:34px}.sabi-final-cta{padding:58px 0}}
+@media(max-width:420px){.sabi-feature-services{grid-template-columns:1fr}.sabi-service-photo{height:155px}.sabi-hero h1{font-size:41px}.sabi-trust-row{display:grid;grid-template-columns:1fr 1fr}.sabi-trust-row span:first-child{grid-column:1/-1}}
+
+
+/* ==========================================================================
+   SabiLinka responsive layout polish — desktop + tablet + mobile
+   ========================================================================== */
+.sabi-home .sabi-hero-inner{width:min(100%,980px);margin-inline:auto}
+.sabi-home .sabi-search{
+  width:min(100%,820px);
+  min-height:62px;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(145px,180px) auto;
+  align-items:stretch;
+  gap:0;
+  padding:5px;
+  overflow:hidden;
+}
+.sabi-home .sabi-search input{
+  min-width:0;
+  width:100%;
+  padding:15px 18px;
+}
+.sabi-home .sabi-search select{
+  width:100%;
+  max-width:none;
+  min-width:0;
+  padding:15px 38px 15px 16px;
+  border-left:1px solid #30415e;
+  border-radius:0;
+  appearance:auto;
+}
+.sabi-home .sabi-search .btn{
+  min-width:108px;
+  width:auto;
+  min-height:52px;
+  padding:0 22px;
+  border-radius:13px;
+  white-space:nowrap;
+}
+.sabi-home .sabi-hero-actions{margin-top:10px}
+.sabi-home .sabi-trust-row{margin-top:28px}
+.sabi-home .sabi-section-heading{align-items:center}
+.sabi-home .sabi-section-heading .btn{flex:0 0 auto;white-space:nowrap}
+
+/* Avoid the desktop header squeezing its navigation into the logo/actions. */
+.sabi-home .navin{
+  width:min(1240px,92%);
+  min-width:0;
+  gap:18px;
+}
+.sabi-home .navin .logo{flex:0 0 auto}
+.sabi-home .navin .links{
+  min-width:0;
+  justify-content:center;
+  gap:0;
+}
+.sabi-home .navin .links a{white-space:nowrap;padding-inline:11px}
+.sabi-home .navin .actions{flex:0 0 auto;white-space:nowrap}
+
+/* Tablet: give the search controls room instead of letting them collide. */
+@media (max-width:1050px){
+  .sabi-home .navin{gap:10px}
+  .sabi-home .navin .links a{padding-inline:7px;font-size:13px}
+  .sabi-home .navin .actions .btn{padding-inline:14px}
+  .sabi-home .sabi-search{grid-template-columns:minmax(0,1fr) 150px auto}
+  .sabi-home .sabi-search .btn{min-width:96px;padding-inline:18px}
+}
+@media (max-width:900px){
+  .sabi-home .navin{height:68px}
+  .sabi-home .navin .links{display:none}
+  .sabi-home .navin .actions .desktop{display:none}
+  .sabi-home .navin .menu{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .sabi-home .sabi-hero{padding-top:62px}
+}
+@media (max-width:760px){
+  .sabi-home .sabi-search{
+    grid-template-columns:1fr;
+    min-height:0;
+    border-radius:16px;
+    padding:5px;
+  }
+  .sabi-home .sabi-search input{
+    min-height:54px;
+    padding:14px 15px;
+  }
+  .sabi-home .sabi-search select{
+    min-height:54px;
+    border-left:0;
+    border-top:1px solid #30415e;
+    padding:14px 15px;
+  }
+  .sabi-home .sabi-search .btn{
+    width:100%;
+    min-height:54px;
+    border-radius:12px;
+  }
+  .sabi-home .sabi-hero-actions{display:grid;grid-template-columns:1fr 1fr}
+  .sabi-home .sabi-hero-actions .btn{width:100%;margin:0}
+  .sabi-home .sabi-section-heading .btn{margin-top:14px}
+}
+@media (max-width:480px){
+  .sabi-home .sabi-hero-actions{grid-template-columns:1fr}
+  .sabi-home .sabi-hero{padding-top:48px}
+  .sabi-home .sabi-hero h1{font-size:40px;letter-spacing:-2px}
+  .sabi-home .sabi-hero p{font-size:16px;line-height:1.55}
+}
+
+/* ======================================================================
+   HOME PAGE — MATCH THE CURRENT SABILINKA LIGHT UI
+   Keep the homepage wording/content, but use the same visual language as
+   the newer Services/Directory pages: white header, soft gray canvas,
+   green accents, rounded cards, restrained shadows and responsive layout.
+   ====================================================================== */
+.sabi-home{
+  --sabi-green:#18a66a;
+  --sabi-green-dark:#087b4f;
+  --sabi-ink:#0b1512;
+  --sabi-muted:#68756f;
+  --sabi-bg:#f6f8f7;
+  --sabi-surface:#fff;
+  --sabi-line:#e2e9e5;
+  background:var(--sabi-bg)!important;
+  color:var(--sabi-ink)!important;
+}
+.sabi-home .sabi-home-nav{
+  background:rgba(255,255,255,.94)!important;
+  border-bottom:1px solid rgba(16,35,29,.07)!important;
+  box-shadow:0 4px 18px rgba(13,52,42,.04);
+}
+.sabi-home .sabi-home-nav .links a{color:#4a5752!important}
+.sabi-home .sabi-home-nav .links a:hover{background:#eff8f4!important;color:var(--sabi-green-dark)!important}
+.sabi-home .sabi-home-nav .outline{background:#fff!important;color:var(--sabi-green-dark)!important;border-color:#cfe4da!important}
+.sabi-home .sabi-home-nav .primary{background:var(--sabi-green)!important;color:#fff!important;box-shadow:0 8px 20px rgba(24,166,106,.18)!important}
+.sabi-home .sabi-home-nav .menu{background:#eaf7f1!important;color:#10231d!important}
+.sabi-home .mobile{background:#fff!important;color:var(--sabi-ink)!important;border-left-color:var(--sabi-line)!important;box-shadow:-12px 0 35px rgba(13,52,42,.08)}
+.sabi-home .mobile a{color:#18382e!important}
+.sabi-home .mobile-install-btn{background:#eaf7f2!important;color:var(--sabi-green-dark)!important;border-color:#cfe5dc!important}
+
+.sabi-home .sabi-hero{
+  background:radial-gradient(circle at 78% 12%,rgba(24,166,106,.12),transparent 32%),linear-gradient(180deg,#fff 0%,#f5faf7 100%)!important;
+  color:var(--sabi-ink)!important;
+  padding:74px 0 78px!important;
+}
+.sabi-home .sabi-hero-inner{max-width:980px!important}
+.sabi-home .sabi-kicker{
+  background:#e8f8f0!important;
+  border:1px solid #d5eee2!important;
+  color:#087b4f!important;
+}
+.sabi-home .sabi-hero h1{color:#0b1512!important}
+.sabi-home .sabi-hero h1 span{color:var(--sabi-green)!important}
+.sabi-home .sabi-hero p{color:#5e6c66!important}
+.sabi-home .sabi-search{
+  background:#fff!important;
+  border:1px solid #e1e9e5!important;
+  box-shadow:0 20px 45px rgba(13,47,32,.12)!important;
+}
+.sabi-home .sabi-search input,.sabi-home .sabi-search select{color:#17251f!important;background:#fff!important}
+.sabi-home .sabi-search input::placeholder{color:#77837e!important}
+.sabi-home .sabi-search select{border-left-color:#e1e9e5!important}
+.sabi-home .sabi-search select option{background:#fff!important;color:#17251f!important}
+.sabi-home .sabi-search .btn{background:var(--sabi-green)!important;color:#fff!important;border-radius:14px!important}
+.sabi-home .sabi-hero-actions .primary{background:var(--sabi-green)!important;color:#fff!important}
+.sabi-home .sabi-hero-actions .outline{background:#fff!important;color:var(--sabi-green-dark)!important;border-color:#cfe4da!important}
+.sabi-home .sabi-trust-row{color:#68756f!important}
+
+.sabi-home .sabi-services{background:#f6f8f7!important;padding-top:78px!important}
+.sabi-home .sabi-section-heading h2{color:#0b1512!important}
+.sabi-home .sabi-section-heading p{color:#68756f!important}
+.sabi-home .sabi-section-heading .outline{background:#fff!important;color:#087b4f!important;border-color:#d5e5df!important}
+.sabi-home .sabi-feature-services{gap:18px!important}
+.sabi-home .sabi-service-photo{
+  border:1px solid #e0e8e4!important;
+  box-shadow:0 12px 34px rgba(12,40,28,.07)!important;
+}
+.sabi-home .sabi-category-chips a{background:#fff!important;color:#285247!important;border:1px solid #dfe9e4!important}
+.sabi-home .sabi-category-chips a:hover{background:#eaf7f2!important;color:#087b4f!important}
+.sabi-home .sabi-more-btn{background:#e8f8f0!important;color:#087b4f!important;border:1px solid #d5eee2!important}
+
+.sabi-home .sabi-trust{background:#fff!important;padding-top:78px!important}
+.sabi-home .sabi-trust-cards article{
+  background:#fff!important;
+  border:1px solid #e1e9e5!important;
+  box-shadow:0 10px 32px rgba(12,40,28,.06)!important;
+  color:#0b1512!important;
+}
+.sabi-home .sabi-icon{background:#eaf7f1!important;color:#087b4f!important}
+.sabi-home .sabi-trust-cards p{color:#68756f!important}
+
+.sabi-home .sabi-launch{background:#f6f8f7!important}
+.sabi-home .sabi-launch-box{box-shadow:0 20px 50px rgba(10,123,78,.14)!important}
+.sabi-home .sabi-simple{background:#fff!important}
+.sabi-home .sabi-steps article{background:#fff!important;border:1px solid #e1e9e5!important;box-shadow:0 10px 30px rgba(12,40,28,.05)!important;color:#0b1512!important}
+.sabi-home .sabi-steps p{color:#68756f!important}
+.sabi-home .sabi-final-cta{background:linear-gradient(135deg,#0c7b50,#18a66a)!important}
+.sabi-home footer{background:#071712!important;border-top:0!important}
+
+/* Mobile: match the clean Services page proportions and prevent cramped controls. */
+@media(max-width:760px){
+  .sabi-home .sabi-hero{padding:54px 0 58px!important}
+  .sabi-home .sabi-hero h1{font-size:clamp(40px,11vw,52px)!important;letter-spacing:-2.5px!important;line-height:1.03!important;margin-top:20px}
+  .sabi-home .sabi-hero p{font-size:17px!important;line-height:1.6!important;padding-inline:4px}
+  .sabi-home .sabi-search{margin-top:28px!important;padding:7px!important;border-radius:22px!important}
+  .sabi-home .sabi-search input,.sabi-home .sabi-search select{min-height:58px!important;padding:15px 16px!important}
+  .sabi-home .sabi-search select{border-top:1px solid #e1e9e5!important}
+  .sabi-home .sabi-search .btn{min-height:56px!important;margin-top:4px}
+  .sabi-home .sabi-hero-actions{display:grid!important;grid-template-columns:1fr!important;gap:10px!important;margin-top:12px!important}
+  .sabi-home .sabi-hero-actions .btn{min-height:54px!important;display:flex;align-items:center;justify-content:center}
+  .sabi-home .sabi-trust-row{display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px!important;margin-top:24px!important}
+  .sabi-home .sabi-trust-row span{font-size:12px!important}
+  .sabi-home .sabi-services,.sabi-home .sabi-trust,.sabi-home .sabi-simple{padding-top:58px!important}
+  .sabi-home .sabi-section-heading h2{font-size:34px!important}
+  .sabi-home .sabi-section-heading p{font-size:16px!important}
+  .sabi-home .sabi-feature-services{grid-template-columns:1fr!important}
+  .sabi-home .sabi-service-photo{height:170px!important;border-radius:22px!important}
+  .sabi-home .sabi-category-chips{justify-content:flex-start!important}
+  .sabi-home .sabi-category-chips a{font-size:14px!important;padding:10px 14px!important}
+}
+@media(min-width:761px) and (max-width:1100px){
+  .sabi-home .sabi-hero{padding-top:62px!important}
+  .sabi-home .sabi-hero h1{font-size:clamp(46px,6vw,68px)!important}
+}
+@media(max-width:420px){
+  .sabi-home .sabi-hero h1{font-size:40px!important}
+  .sabi-home .sabi-trust-row{grid-template-columns:1fr!important}
+  .sabi-home .sabi-trust-row span:first-child{grid-column:auto}
+}
+
+/* SabiLinka two-month free launch promotion */
+.promo-countdown{margin:18px auto;padding:22px;text-align:center;border-radius:18px}
+.promo-timer{display:grid;grid-template-columns:repeat(4,minmax(70px,1fr));gap:10px;max-width:620px;margin:18px auto}
+.promo-timer span{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 8px;border-radius:14px;background:rgba(0,0,0,.05)}
+.promo-timer b{font-size:clamp(1.5rem,5vw,2.3rem);line-height:1}
+.promo-timer small{margin-top:7px;opacity:.75}
+@media(max-width:520px){.promo-timer{gap:6px}.promo-timer span{padding:11px 4px}.promo-timer b{font-size:1.35rem}.promo-timer small{font-size:.7rem}}
+
+/* SabiLinka homepage service photography - real image URLs */
+.sabi-home .sabi-feature-services .sabi-service-photo{position:relative!important;overflow:hidden!important;background:#102a43!important;background-repeat:no-repeat!important;background-size:cover!important;background-position:center!important;} .sabi-home .sabi-feature-services .service-makeup{background-image:url("./assets/services/makeup.svg")!important;} .sabi-home .sabi-feature-services .service-electric{background-image:url("./assets/services/electrician.svg")!important;} .sabi-home .sabi-feature-services .service-carpentry{background-image:url("./assets/services/carpentry.svg")!important;} .sabi-home .sabi-feature-services .service-plumber{background-image:url("./assets/services/plumber.svg")!important;}
+.sabi-home .sabi-feature-services .sabi-service-photo img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;display:block!important;z-index:0!important;opacity:1!important;filter:none!important;transition:transform .35s ease!important;}
+.sabi-home .sabi-feature-services .sabi-service-photo::before{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;background:linear-gradient(to top,rgba(3,12,22,.88) 0%,rgba(3,12,22,.35) 55%,rgba(3,12,22,.05) 100%)!important;}
+.sabi-home .sabi-feature-services .sabi-service-photo span{position:relative!important;z-index:2!important;color:#fff!important;}
+.sabi-home .sabi-feature-services .sabi-service-photo:hover img{transform:scale(1.06)!important;}

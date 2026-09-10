@@ -1,0 +1,6 @@
+{
+  "version": "navigation-thorough-fix-2026-09-03",
+  "serviceWorker": "sabilinka-v14-20260903-navigation-fix",
+  "notes": "Fixed service-worker navigation fallback that could display /home for dashboard and other pages; normal links are no longer hijacked by the navigation patch; HTML is served with no-store headers to prevent stale deployed pages.",
+  "build": "20260903-navigation-route-cache-fix"
+}

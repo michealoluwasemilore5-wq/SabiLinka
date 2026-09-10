@@ -1,0 +1,59 @@
+services:
+  - type: web
+    name: sabilinka
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-5.6-luna
+      - key: AI_DAILY_CHAT_LIMIT
+        value: "20"
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: SITE_URL
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
+      - key: PAYSTACK_SECRET_KEY
+        sync: false
+      - key: BREVO_API_KEY
+        sync: false
+      - key: BREVO_FROM_EMAIL
+        sync: false
+      - key: BREVO_FROM_NAME
+        value: SabiLinka
+      - key: VAPID_PUBLIC_KEY
+        sync: false
+      - key: VAPID_PRIVATE_KEY
+        sync: false
+      - key: VAPID_SUBJECT
+        value: mailto:sabilinka12@gmail.com
+      - key: CONTACT_TO_EMAIL
+        value: sabilinka12@gmail.com
+      - key: CONTACT_PHONE
+        value: "09159083859"
+      - key: OTP_TTL_MINUTES
+        value: "10"
+      - key: OTP_RESEND_SECONDS
+        value: "60"
+      - key: RESET_TTL_MINUTES
+        value: "15"
+      - key: JWT_EXPIRES_IN
+        value: "2h"
+      - key: NODE_ENV
+        value: production
+      - key: DB_POOL_MAX
+        value: "10"

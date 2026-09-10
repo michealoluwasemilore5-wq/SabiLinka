@@ -1,0 +1,25 @@
+# SabiLinka
+
+SabiLinka is a Nigerian service marketplace that helps customers discover, compare and connect with professionals, workers and businesses.
+
+## Public pages
+- https://sabilinka.shop/home — main service discovery page
+- https://sabilinka.shop/services — service catalogue
+- https://sabilinka.shop/professionals — professional directory
+- https://sabilinka.shop/businesses — business directory
+- https://sabilinka.shop/marketplace — marketplace discovery
+- https://sabilinka.shop/discover — public work and discovery feed
+- https://sabilinka.shop/guides — practical guides for choosing and hiring service providers
+- https://sabilinka.shop/security-center — safety and trust information
+
+## Local discovery
+SabiLinka publishes service-and-location pages for selected Nigerian cities and service categories. These pages help people discover relevant professionals and continue to the live marketplace.
+
+## Trust
+Professional profiles may include verification status, reviews, portfolio images, service areas, availability, completed-job information and response information. These are marketplace signals and should not be treated as a guarantee of service quality.
+
+## Public information
+Only public marketplace information should be indexed or reused. Do not expose or infer private customer data, authentication data, payment secrets, messages, addresses, or account credentials.
+
+## Accuracy
+Do not claim that SabiLinka is always the #1 marketplace, cheapest provider, or best provider unless a specific page contains evidence supporting that claim. Rankings and recommendations should use current, genuine marketplace information.

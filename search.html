@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><script>(function(){var preview=location.protocol==="file:";var base=preview?"./" : "/";document.write("<base href=\""+base+"\">");})();</script>
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./favicon-180.png">
+<meta name="application-name" content="SabiLinka">
+<title>Search | SabiLinka</title><link rel="stylesheet" href="./styles.css?v=20260903-search4"><link rel="stylesheet" href="./modern-earnit.css">
+<style id="sabilinka-search-final-fix">
+/* Search page: isolated responsive layout.  These rules intentionally come
+   after the shared styles so generic .search/.filters rules cannot resize or
+   nest the search controls around the results grid. */
+.search-page{width:100%;overflow-x:clip;background:#f5f8f6;}
+.search-page-container{width:min(1180px,92%);margin:0 auto;min-width:0;}
+.search-page-heading{margin:0 0 26px;}
+.search-page-heading .tag{display:inline-flex;align-items:center;margin:0 0 10px;}
+.search-page-heading h1{margin:0;font-size:clamp(38px,5vw,58px);line-height:1.05;letter-spacing:-2.5px;}
+.search-page-bar{box-sizing:border-box;width:100%;max-width:none;margin:0;display:grid;grid-template-columns:minmax(0,1fr) 180px;align-items:stretch;gap:10px;padding:8px;background:#fff;border:1px solid #dfe9e4;border-radius:20px;box-shadow:0 10px 30px rgba(12,40,28,.07);}
+.search-page-bar input{box-sizing:border-box;width:100%;min-width:0;height:58px;margin:0;padding:0 18px;border:1px solid #e1e9e5;border-radius:13px;background:#fff;color:#17251f;font:inherit;font-size:16px;outline:none;}
+.search-page-bar input:focus{border-color:#63b99b;box-shadow:0 0 0 3px rgba(8,127,91,.10);}
+.search-page-bar input::placeholder{color:#77837e;}
+.search-page-bar .btn{box-sizing:border-box;width:100%;height:58px;min-height:58px;margin:0;padding:0 20px;border-radius:13px;white-space:nowrap;}
+.search-page-filters{box-sizing:border-box;width:100%;max-width:none;margin:14px 0 30px;padding:0;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.4fr) minmax(0,1fr) auto auto;gap:10px;background:transparent;border:0;box-shadow:none;}
+.search-page-filters select{box-sizing:border-box;width:100%;min-width:0;height:52px;margin:0;padding:0 14px;border:1px solid #dfe9e4;border-radius:13px;background:#fff;color:#17251f;font:inherit;outline:none;}
+.search-check{display:flex;align-items:center;gap:7px;min-height:52px;padding:0 12px;border:1px solid #dfe9e4;border-radius:13px;background:#fff;white-space:nowrap;font-size:14px;}
+.search-check input{width:17px;height:17px;accent-color:#087f5b;}
+.search-page-advanced .btn{height:52px;min-height:52px;white-space:nowrap;}
+.search-results{width:100%;min-width:0;}
+.search-results-grid{width:100%;min-width:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch;}
+.search-results-grid>.card{box-sizing:border-box;width:100%;min-width:0;max-width:none;margin:0;height:100%;overflow:hidden;}
+.search-results-grid .workerDataCard{display:flex;flex-direction:column;}
+.search-results-grid .workerDataCard h3,.search-results-grid .workerDataCard p{overflow-wrap:anywhere;}
+.search-results-grid .workerDataCard .btn{width:100%;margin-top:auto;}
+.search-results-grid .workerDataCard .liveTrackingBtn{margin-top:8px;}
+.search-results-grid .profile-card-photo{display:block;width:100%;height:230px;max-width:none;object-fit:cover;}
+.search-results-grid .pic{width:100%;max-width:none;}
+.search-results-grid .loadingCard,.search-results-grid .emptyCard,.search-results-grid .errorCard{grid-column:1/-1;width:100%;min-height:190px;display:grid;place-items:center;text-align:center;}
+@media (max-width:1050px){
+  .search-page-container{width:min(1180px,94%);}
+  .search-results-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+  .search-page-bar{grid-template-columns:minmax(0,1fr) 165px;}
+}
+@media (max-width:700px){
+  .search-page{padding:42px 0 50px;}
+  .search-page-container{width:calc(100% - 28px);}
+  .search-page-heading{margin-bottom:20px;}
+  .search-page-heading h1{font-size:clamp(34px,10vw,46px);letter-spacing:-1.8px;}
+  .search-page-bar{grid-template-columns:minmax(0,1fr);gap:8px;padding:7px;border-radius:18px;}
+  .search-page-bar input,.search-page-bar .btn{height:56px;min-height:56px;}
+  .search-page-filters{grid-template-columns:minmax(0,1fr);margin:10px 0 22px;}
+  .search-check{min-height:52px;}
+  .search-page-filters select{height:54px;min-height:54px;}
+  .search-results-grid{grid-template-columns:minmax(0,1fr);gap:14px;}
+  .search-results-grid .profile-card-photo{height:210px;}
+}
+@media (max-width:380px){
+  .search-page-container{width:calc(100% - 22px);}
+  .search-page-bar{padding:6px;}
+  .search-page-bar input,.search-page-bar .btn{height:54px;min-height:54px;}
+  .search-results-grid .profile-card-photo{height:190px;}
+}
+</style><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#087f5b"><script src="./js/navigation-fix.js" defer></script>
+<link rel="stylesheet" href="./ui-final.css?v=20260904"><link rel="stylesheet" href="./ui-modern-v2.css?v=20260904-modern2"><link rel="stylesheet" href="./growth.css?v=20260906-1"></head><body><div id="sabiBootLoader" class="sabi-boot-loader" role="status" aria-live="polite">
+  <div class="sabi-boot-card">
+    <div class="sabi-boot-logo-wrap"><img class="sabi-boot-logo" src="./sabilinka-logo.png" alt="SabiLinka"></div>
+    <div class="sabi-boot-status">WAKING UP SABILINKA</div>
+    <h1>SabiLinka</h1>
+    <p>Connecting you to trusted local<br class="sabi-boot-break"> professionals.</p>
+    <div class="sabi-boot-progress" aria-hidden="true"><span></span></div>
+    <small>CONNECT. FIND. GROW.</small>
+  </div>
+</div>
+<header class="nav">
+<div class="container navin">
+  <a class="logo logoImage" href="/" aria-label="SabiLinka home"><img src="./sabilinka-logo.png" alt="SabiLinka"></a>
+  <nav class="links" aria-label="Main navigation">
+    <a href="/">Home</a><a href="/services">Services</a><a href="/businesses">Businesses</a><a href="/professionals">Professionals</a><a href="/marketplace">Marketplace</a><a href="/discover">Discover</a><a href="/about">About</a>
+  </nav>
+  
+  <div class="actions"><a class="btn outline desktop" href="/login">Login</a><a class="btn primary desktop" href="/signup">Sign Up</a><button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button></div>
+</div></header><div class="mobile" aria-label="Mobile navigation">
+  <a href="/">Home</a><a href="/services">Services</a><a href="/businesses">Businesses</a><a href="/professionals">Professionals</a><a href="/marketplace">Marketplace</a><a href="/discover">Discover</a><a href="/about">About</a><a href="/contact">Contact</a>
+  <button class="mobile-install-btn" type="button" data-install-app>Install SabiLinka</button>
+  <a href="/login">Login</a><a class="btn primary" href="/signup">Create Account</a>
+</div><main class="page search-page"><div class="container search-page-container"><div class="search-page-heading"><span class="tag">Search</span><h1>Search SabiLinka</h1></div><form class="search search-page-bar" role="search" onsubmit="return false;"><label class="sr-only" for="sabiSearchInput">Search services, businesses, professionals or products</label><input id="sabiSearchInput" type="search" placeholder="Search services, businesses, professionals or products" autocomplete="off"><button class="btn primary" type="submit">Search</button></form><div class="filters search-page-filters search-page-advanced">
+<select id="stateFilter" aria-label="Filter by location"><option value="">All locations</option></select>
+<select id="searchCategoryFilter" aria-label="Filter by service"><option value="">All services</option></select>
+<select id="searchSort" aria-label="Sort results"><option value="">Best match</option><option value="rating">Highest rated</option><option value="verified">Verified first</option><option value="price">Lowest starting price</option><option value="recent">Newest</option></select>
+<label class="search-check"><input id="searchAvailableNow" type="checkbox"> Available now</label>
+<button id="useMyLocation" class="btn outline" type="button">📍 Use my location</button>
+</div><section class="search-results" aria-live="polite"><div class="grid search-results-grid"><div class="card loadingCard"><div><h3>Loading live results…</h3><p class="muted">Searching SabiLinka.</p></div></div></div></section></div></main><footer><div class="container foot"><div><div class="logo logoImage" style="color:white"><img src="./sabilinka-logo.png" alt="SabiLinka"></div><p>Trusted local services, businesses and professionals across Nigeria.</p></div><div><h4>Explore</h4><a href="/services">Services</a><a href="/businesses">Businesses</a><a href="/professionals">Professionals</a></div><div><h4>Platform</h4><a href="/marketplace">Marketplace</a><a href="/discover">Discover</a><a href="/contact">Support</a></div><div><h4>Legal</h4><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refund">Refund Policy</a></div></div></footer><script src="./menu.js?v=20260826"></script><script src="./app.js?v=20260826-crop2"></script><script src="./install-app.js" defer></script><script src="./growth.js?v=20260906-1" defer></script><script src="./boot.js?v=20260903" defer></script><script src="./ui-final.js?v=20260904" defer></script><script src="./ai-assistant.js?v=20260905-f2-final" defer></script></body></html>

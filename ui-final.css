@@ -1,0 +1,334 @@
+
+/* =========================================================
+   SABILINKA — FINAL PRODUCT UI SYSTEM
+   Frontend-only visual and interaction polish.
+   Official logo asset is intentionally not modified.
+   ========================================================= */
+
+:root{
+  --sl-brand:#0aa66f;
+  --sl-brand-dark:#087a53;
+  --sl-brand-deep:#063d2c;
+  --sl-ink:#0b1713;
+  --sl-muted:#66756e;
+  --sl-bg:#f5f8f6;
+  --sl-surface:#ffffff;
+  --sl-line:#dfe9e4;
+  --sl-soft:#eaf8f2;
+  --sl-radius-sm:12px;
+  --sl-radius:18px;
+  --sl-radius-lg:26px;
+  --sl-shadow:0 10px 35px rgba(7,42,29,.07);
+  --sl-shadow-lg:0 24px 70px rgba(7,42,29,.12);
+  --sl-focus:0 0 0 4px rgba(10,166,111,.16);
+}
+
+/* Base */
+html{scroll-behavior:smooth}
+body{
+  color:var(--sl-ink);
+  background:var(--sl-bg);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+::selection{background:rgba(10,166,111,.18);color:var(--sl-ink)}
+:focus-visible{outline:none;box-shadow:var(--sl-focus)!important}
+button,input,select,textarea{font:inherit}
+button:disabled,.btn:disabled{cursor:not-allowed;opacity:.58}
+img{max-width:100%}
+
+/* Header / navigation */
+.nav{
+  background:rgba(255,255,255,.94)!important;
+  border-bottom:1px solid rgba(17,45,35,.09)!important;
+  box-shadow:0 2px 18px rgba(8,38,27,.035);
+  backdrop-filter:blur(18px);
+}
+.navin{min-height:74px}
+.logoImage{height:44px;min-width:150px}
+.logoImage img{height:44px;max-width:185px;width:auto}
+.links a{
+  color:#40534b!important;
+  font-weight:720;
+  transition:background .18s ease,color .18s ease,transform .18s ease;
+}
+.links a:hover{background:var(--sl-soft)!important;color:var(--sl-brand-dark)!important}
+.actions .btn,.hero .btn,.sabi-hero-actions .btn{transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{
+  background:linear-gradient(135deg,var(--sl-brand),#079361)!important;
+  box-shadow:0 9px 22px rgba(10,166,111,.18);
+}
+.btn.primary:hover{box-shadow:0 13px 28px rgba(10,166,111,.25)}
+.btn.outline{
+  border-color:#cbdad4!important;
+  color:var(--sl-brand-dark)!important;
+  background:#fff!important;
+}
+.btn.outline:hover{background:var(--sl-soft)!important;border-color:#a9cfc0!important}
+.menu{
+  border:1px solid #d7e5df!important;
+  background:#f0faf6!important;
+  color:var(--sl-brand-dark)!important;
+}
+
+/* Mobile navigation */
+.mobile{
+  background:rgba(255,255,255,.98)!important;
+  border-left:1px solid var(--sl-line)!important;
+  box-shadow:-25px 0 70px rgba(8,35,26,.14)!important;
+  backdrop-filter:blur(18px);
+}
+.mobile a{color:#253a32!important}
+.mobile a:hover{background:var(--sl-soft);color:var(--sl-brand-dark)!important}
+.mobile.open{transform:translateX(0)}
+body.menuOpen{overflow:hidden}
+
+/* Homepage: premium light shell while retaining SabiLinka green */
+.sabi-home{background:#f7faf8!important;color:var(--sl-ink)!important}
+.sabi-home .sabi-home-nav{
+  background:rgba(255,255,255,.95)!important;
+  border-bottom:1px solid rgba(17,45,35,.09)!important;
+}
+.sabi-home .sabi-home-nav .links a{color:#40534b!important}
+.sabi-home .sabi-home-nav .links a:hover{background:var(--sl-soft)!important;color:var(--sl-brand-dark)!important}
+.sabi-home .sabi-home-nav .outline{background:#fff!important;color:var(--sl-brand-dark)!important;border-color:#cbdad4!important}
+.sabi-home .sabi-home-nav .primary{background:linear-gradient(135deg,var(--sl-brand),#079361)!important;color:#fff!important}
+.sabi-home .sabi-home-nav .menu{background:#f0faf6!important;color:var(--sl-brand-dark)!important}
+.sabi-home .mobile{background:#fff!important}
+.sabi-home .mobile a{color:#253a32!important}
+
+/* Hero */
+.sabi-hero{
+  position:relative;
+  isolation:isolate;
+  background:
+    radial-gradient(circle at 85% 12%,rgba(10,166,111,.17),transparent 25%),
+    radial-gradient(circle at 8% 90%,rgba(10,166,111,.10),transparent 28%),
+    linear-gradient(180deg,#073e2e 0%,#062f24 58%,#05271e 100%)!important;
+  padding:94px 0 78px!important;
+}
+.sabi-hero:after{
+  content:"";
+  position:absolute;inset:auto 0 -1px 0;height:90px;z-index:-1;
+  background:linear-gradient(to bottom,transparent,#f7faf8);
+  pointer-events:none;
+}
+.sabi-hero h1{
+  font-size:clamp(45px,6.5vw,78px)!important;
+  line-height:1.01!important;
+  letter-spacing:-4px!important;
+  font-weight:850!important;
+}
+.sabi-hero h1 span{color:#36d89d!important}
+.sabi-hero p{color:#c0d3ca!important}
+.sabi-kicker{
+  background:rgba(10,166,111,.11)!important;
+  border-color:rgba(67,220,164,.28)!important;
+  color:#5be3b1!important;
+}
+.sabi-search{
+  background:rgba(255,255,255,.075)!important;
+  border:1px solid rgba(255,255,255,.18)!important;
+  box-shadow:0 25px 65px rgba(0,0,0,.24)!important;
+  backdrop-filter:blur(15px);
+}
+.sabi-search input,.sabi-search select{color:#fff!important}
+.sabi-search input::placeholder{color:#b3c7bd!important}
+.sabi-search select option{background:#103a2e!important}
+.sabi-search .btn{background:#29d397!important;color:#05261b!important;font-weight:850}
+.sabi-trust-row span{color:#bcd1c8!important}
+
+/* Sections */
+.section{padding:84px 0!important}
+.sabi-services,.sabi-trust,.sabi-simple{background:#f7faf8}
+.sabi-section-heading h2,.head h2{
+  color:var(--sl-ink);
+  letter-spacing:-1.8px;
+  font-weight:820;
+}
+.sabi-section-heading p,.head p{color:var(--sl-muted)}
+.sabi-service-photo{
+  border-radius:22px!important;
+  box-shadow:0 12px 35px rgba(7,42,29,.10)!important;
+  border:1px solid rgba(255,255,255,.5);
+  overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.sabi-service-photo:hover{transform:translateY(-5px);box-shadow:0 22px 48px rgba(7,42,29,.15)!important}
+.sabi-category-chips a{
+  border:1px solid var(--sl-line)!important;
+  background:#fff!important;
+  color:#345149!important;
+  box-shadow:0 4px 12px rgba(7,42,29,.035);
+  transition:all .18s ease;
+}
+.sabi-category-chips a:hover{
+  color:var(--sl-brand-dark)!important;
+  border-color:#a9d4c2!important;
+  background:var(--sl-soft)!important;
+  transform:translateY(-1px);
+}
+
+/* Generic cards and data grids */
+.card,.stat,.authbox,.promo-countdown{
+  background:var(--sl-surface)!important;
+  border:1px solid var(--sl-line)!important;
+  box-shadow:var(--sl-shadow)!important;
+}
+.card{
+  border-radius:20px!important;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{
+  border-color:#c9ded5!important;
+  box-shadow:var(--sl-shadow-lg)!important;
+}
+.pic{
+  border:1px solid #dcece5;
+  background:linear-gradient(135deg,#f1fbf7,#e1f5ec)!important;
+}
+.tag{
+  border:1px solid #d3eee3!important;
+  background:#eaf8f2!important;
+  color:#087a53!important;
+}
+.stars{color:#a86d00!important}
+.profile-card-photo{border-radius:17px!important}
+.dataCard .btn{margin-top:4px}
+
+/* Trust / steps */
+.sabi-trust-cards article,.sabi-steps article{
+  background:#fff!important;
+  border:1px solid var(--sl-line)!important;
+  border-radius:20px!important;
+  box-shadow:0 8px 28px rgba(7,42,29,.055)!important;
+}
+.sabi-trust-cards article{transition:transform .2s ease,box-shadow .2s ease}
+.sabi-trust-cards article:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(7,42,29,.10)!important}
+.sabi-icon{background:var(--sl-soft)!important;color:var(--sl-brand-dark)!important}
+
+/* Launch / CTA */
+.sabi-launch-box,.sabi-final-cta>div>div{
+  border-radius:28px!important;
+  box-shadow:0 25px 65px rgba(7,67,46,.16)!important;
+}
+.sabi-launch-box{
+  background:linear-gradient(135deg,#063d2c,#087a53)!important;
+}
+.sabi-launch-box h2,.sabi-final-cta h2{letter-spacing:-2px}
+.sabi-launch-badge{
+  border:1px solid rgba(255,255,255,.2)!important;
+  box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+.sabi-final-cta>div>div{
+  background:linear-gradient(135deg,#063d2c,#087a53)!important;
+}
+.sabi-final-cta .btn.outline{background:rgba(255,255,255,.1)!important;color:#fff!important;border-color:rgba(255,255,255,.25)!important}
+
+/* Directory / filters */
+.page{padding:72px 0!important}
+.page h1{font-weight:850!important;letter-spacing:-3px!important}
+.filters{
+  background:rgba(255,255,255,.92)!important;
+  border:1px solid var(--sl-line)!important;
+  border-radius:18px!important;
+  box-shadow:var(--sl-shadow)!important;
+  backdrop-filter:blur(12px);
+}
+.filters input,.filters select,.field input,.field select,.field textarea{
+  border-color:#d7e5df!important;
+  background:#fff!important;
+  color:var(--sl-ink)!important;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.filters input:focus,.filters select:focus,.field input:focus,.field select:focus,.field textarea:focus{
+  border-color:#72bda2!important;box-shadow:var(--sl-focus)!important;outline:none;
+}
+.field label{color:#344a42}
+
+/* Forms / auth */
+.auth{
+  background:
+    radial-gradient(circle at 50% 0,rgba(10,166,111,.13),transparent 38%),
+    #f7faf8!important;
+}
+.authbox{border-radius:26px!important;box-shadow:var(--sl-shadow-lg)!important}
+.authbox h1{font-weight:850;letter-spacing:-2px}
+.authbox .btn{min-height:48px}
+.validation-invalid{border-color:#d64545!important;box-shadow:0 0 0 3px rgba(214,69,69,.10)!important}
+.field-error{color:#b42318!important;font-size:12px;font-weight:700;margin:5px 0 0}
+.google-auth-btn{box-shadow:0 4px 14px rgba(7,42,29,.05)!important}
+
+/* Dashboard */
+.dash{background:#f5f8f6!important}
+.side{
+  background:#fff!important;
+  border-right:1px solid var(--sl-line)!important;
+}
+.side a{transition:background .18s ease,color .18s ease}
+.side a:hover,.side a.active{background:var(--sl-soft)!important;color:var(--sl-brand-dark)!important}
+.main{min-width:0}
+.stat b{font-weight:850}
+.table{border:1px solid var(--sl-line);border-radius:16px;overflow:hidden}
+.table th{background:#f5faf7;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#60736b}
+.table td{background:#fff}
+
+/* Feedback states */
+.loadingCard,.emptyCard,.errorCard{border-radius:20px!important}
+.loadingCard:before{
+  content:"";
+  width:24px;height:24px;border:3px solid #dcece5;border-top-color:var(--sl-brand);
+  border-radius:50%;display:block;margin:0 auto 12px;animation:slSpin .8s linear infinite;
+}
+@keyframes slSpin{to{transform:rotate(360deg)}}
+
+/* Footer */
+footer{
+  background:#041e16!important;
+  border-top:1px solid rgba(255,255,255,.06);
+}
+footer .logoImage img{filter:none}
+footer p,footer a{color:#afc2ba}
+footer a:hover{color:#fff}
+
+/* Small utility */
+.sabi-back-top{
+  position:fixed;right:18px;bottom:18px;z-index:40;
+  width:46px;height:46px;border:1px solid var(--sl-line);border-radius:50%;
+  background:rgba(255,255,255,.94);color:var(--sl-brand-dark);
+  box-shadow:0 12px 30px rgba(7,42,29,.14);
+  display:grid;place-items:center;font-size:19px;font-weight:900;
+  opacity:0;pointer-events:none;transform:translateY(8px);
+  transition:opacity .2s ease,transform .2s ease;
+}
+.sabi-back-top.is-visible{opacity:1;pointer-events:auto;transform:none}
+.sabi-page-progress{
+  position:fixed;top:0;left:0;width:0;height:3px;z-index:100;
+  background:linear-gradient(90deg,#0aa66f,#48e1ad);
+  pointer-events:none;
+}
+
+/* Avoid layout jumps on mobile */
+@media(max-width:900px){
+  .navin{min-height:68px}
+  .logoImage{min-width:0}
+  .heroGrid{gap:32px}
+}
+@media(max-width:640px){
+  .section{padding:58px 0!important}
+  .sabi-hero{padding:65px 0 58px!important}
+  .sabi-hero h1{font-size:clamp(39px,12vw,53px)!important;letter-spacing:-2.5px!important}
+  .sabi-hero p{font-size:16px!important}
+  .sabi-search{flex-direction:column!important;border-radius:18px!important}
+  .sabi-search input,.sabi-search select{min-height:52px;width:100%;max-width:none!important;border:0!important}
+  .sabi-search .btn{min-height:52px;border-radius:12px!important;margin:5px}
+  .page{padding:48px 0!important}
+  .page h1{letter-spacing:-2px!important}
+  .sabi-launch-box{border-radius:22px!important}
+  .sabi-final-cta>div>div{border-radius:22px!important}
+  .sabi-back-top{right:14px;bottom:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}

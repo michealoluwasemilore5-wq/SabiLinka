@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>(function(){var preview=location.protocol==="file:";var base=preview?"./" : "/";document.write("<base href=\""+base+"\">");})();</script>
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./favicon-180.png">
+<meta name="application-name" content="SabiLinka">
+
+<title>Live Tracking | SabiLinka</title>
+<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./modern-earnit.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+.map-status{position:absolute;left:12px;right:12px;bottom:12px;z-index:1000;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.96);color:#7a2e2e;font-size:13px;box-shadow:0 4px 18px rgba(0,0,0,.12)}#map{position:relative}.trackWrap{padding:28px 0}.trackGrid{display:grid;grid-template-columns:340px 1fr;gap:18px;min-height:650px}.trackCard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}#map{min-height:650px;border-radius:20px;overflow:hidden;border:1px solid var(--line)}.trackStatus{display:flex;align-items:center;gap:9px;padding:12px;background:var(--soft);border-radius:12px;margin:12px 0}.dot{width:10px;height:10px;border-radius:50%;background:#16a36d}.metric{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:12px 0}.shareBox{background:#f7faf8;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:14px}.trackNotice{font-size:13px;color:var(--muted)}@media(max-width:800px){.trackGrid{grid-template-columns:1fr}.trackGrid .trackCard{order:1}#map{min-height:55vh}.trackWrap{padding:16px 0}}
+</style><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#087f5b"><script src="./js/navigation-fix.js" defer></script>
+<link rel="stylesheet" href="./ui-final.css?v=20260904"><link rel="stylesheet" href="./ui-modern-v2.css?v=20260904-modern2"><link rel="stylesheet" href="./ai-assistant.css?v=20260905"></head><body><div id="sabiBootLoader" class="sabi-boot-loader" role="status" aria-live="polite">
+  <div class="sabi-boot-card">
+    <div class="sabi-boot-logo-wrap"><img class="sabi-boot-logo" src="./sabilinka-logo.png" alt="SabiLinka"></div>
+    <div class="sabi-boot-status">WAKING UP SABILINKA</div>
+    <h1>SabiLinka</h1>
+    <p>Connecting you to trusted local<br class="sabi-boot-break"> professionals.</p>
+    <div class="sabi-boot-progress" aria-hidden="true"><span></span></div>
+    <small>CONNECT. FIND. GROW.</small>
+  </div>
+</div>
+<div class="topbar"><div class="container"><span>🇳🇬 Trusted local services across Nigeria</span><span>Live service tracking</span></div></div>
+<header class="navbar"><div class="container navInner"><a class="sabi-header-logo" href="/" aria-label="SabiLinka home"><img src="./sabilinka-logo.png" alt="SabiLinka"></a><div class="navActions"><button class="nav-install-btn desktop" type="button" data-install-app>Download App</button><a class="btn outline desktopAction" href="/dashboard.html">Dashboard</a><button class="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button></div></div></header>
+<div class="mobilePanel"><a href="/">Home</a><a href="/services.html">Services</a><a href="/professionals.html">Professionals</a><a href="/dashboard.html">Dashboard</a></div>
+<main class="track-page-shell"><section class="track-map-hero"><div class="container"><div class="track-map-hero-card"><div class="track-map-hero-icon" aria-hidden="true">📍</div><div><span class="eyebrow">Live location</span><h1>Service tracking</h1><p class="muted">Only the people involved in this service can see shared live locations.</p></div></div></div></section><section><div class="container"><div class="track-map-grid"><aside class="track-map-panel"><div id="loading"><h3>Loading tracking…</h3></div><div id="panel" hidden>
+<div class="trackStatus"><span class="dot"></span><b id="statusText">Waiting for service</b></div>
+<div class="metric"><span>Distance</span><b id="distance">—</b></div><div class="metric"><span>Worker</span><b id="workerState">Not shared</b></div><div class="metric"><span>Customer</span><b id="customerState">Not shared</b></div>
+<div class="shareBox"><b>Your location</b><p class="trackNotice">SabiLinka asks for your phone's location permission. Your precise location is shared only during this active service.</p><button id="shareBtn" class="btn primary" style="width:100%">Enable live location</button><button id="endBtn" class="btn outline" style="width:100%;margin-top:8px">Stop tracking</button></div>
+<div id="requestBox" class="shareBox" hidden><b>New tracking request</b><p class="trackNotice">Accept the request before live tracking begins.</p><button id="acceptBtn" class="btn primary" style="width:100%">Accept & start tracking</button></div>
+</div></aside><div id="map"><div id="mapStatus" class="map-status" hidden></div></div></div></div></section></main>
+<script src="./menu.js?v=20260826"></script><script src="./app.js?v=20260826-crop2"></script><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script><script src="./tracking.js?v=20260906-map-fix1"></script><script src="./install-app.js" defer></script><script src="./boot.js?v=20260903" defer></script><script src="./ui-final.js?v=20260904" defer></script><script src="./ai-assistant.js?v=20260905-f2" defer></script></body></html>

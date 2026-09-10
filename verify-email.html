@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var preview=location.protocol==="file:";var base=preview?"./" : "/";document.write("<base href=\""+base+"\">");})();</script>
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./favicon-180.png">
+<meta name="application-name" content="SabiLinka">
+
+<title>Verify your email | SabiLinka</title>
+<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./modern-earnit.css">
+<meta name="theme-color" content="#087f5b">
+<style>
+html,body{margin:0;min-height:100%;background:#f5faf8}
+body.verify-page{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.verify-main{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;box-sizing:border-box}
+.verify-card{width:min(100%,480px);background:#fff;border:1px solid #e2ebe7;border-radius:24px;padding:40px 32px;box-sizing:border-box;text-align:center;box-shadow:0 20px 60px rgba(0,40,30,.10)}
+.verify-logo{width:180px;height:auto;margin:0 auto 26px;display:block}
+.verify-card h1{margin:0 0 12px;font-size:clamp(28px,7vw,38px)}
+.verify-card p{line-height:1.6;margin:0 0 24px}
+.verify-card .field{text-align:left;margin-bottom:16px}
+.verify-card input{width:100%;box-sizing:border-box;text-align:center;font-size:24px;letter-spacing:7px}
+.verify-actions{display:grid;gap:10px}
+.verify-status{min-height:24px;margin-top:16px;font-weight:700}
+.verify-status.error{color:#b42318}.verify-status.ok{color:#087f5b}
+.verify-back{display:inline-block;margin-top:22px;color:#087f5b;font-weight:800;text-decoration:none}
+@media(max-width:520px){.verify-main{padding:16px}.verify-card{padding:30px 20px;border-radius:20px}.verify-logo{width:150px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script src="./js/navigation-fix.js" defer></script>
+<link rel="stylesheet" href="./ui-final.css?v=20260904"><link rel="stylesheet" href="./ui-modern-v2.css?v=20260904-modern2"><link rel="stylesheet" href="./ai-assistant.css?v=20260905"></head>
+<body class="verify-page">
+<div id="sabiBootLoader" class="sabi-boot-loader" role="status" aria-live="polite">
+  <div class="sabi-boot-card">
+    <div class="sabi-boot-logo-wrap"><img class="sabi-boot-logo" src="./sabilinka-logo.png" alt="SabiLinka"></div>
+    <div class="sabi-boot-status">WAKING UP SABILINKA</div>
+    <h1>SabiLinka</h1>
+    <p>Connecting you to trusted local<br class="sabi-boot-break"> professionals.</p>
+    <div class="sabi-boot-progress" aria-hidden="true"><span></span></div>
+    <small>CONNECT. FIND. GROW.</small>
+  </div>
+</div>
+
+<main class="verify-main">
+  <section class="verify-card" aria-labelledby="verifyTitle">
+    <img class="verify-logo" src="./sabilinka-logo.png" alt="SabiLinka">
+    <h1 id="verifyTitle">Verify your email</h1>
+    <p>Enter the 6-digit verification code we sent to your email address.</p>
+    <form novalidate id="verifyForm">
+      <div class="field">
+        <label for="otp">Verification code</label>
+        <input id="otp" name="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+      </div>
+      <div class="verify-actions">
+        <button class="btn primary" type="submit" id="verifyBtn">Continue</button>
+        <button class="btn outline" type="button" id="resendOtp">Resend code</button>
+      </div>
+    </form>
+    <div id="verifyStatus" class="verify-status" role="status" aria-live="polite"></div>
+    <a class="verify-back" href="/login.html">Back to login</a>
+  </section>
+</main>
+<script src="./verify-email.js?v=20260826-verify-404-fix" defer></script>
+<script src="./form-validation.js"></script><script src="./boot.js?v=20260903" defer></script><script src="./ui-final.js?v=20260904" defer></script><script src="./ai-assistant.js?v=20260905-f2" defer></script></body>
+</html>
